@@ -83,45 +83,61 @@ function playLearningAudio(text: string, path: string): void {
 
 function SongCard({ song }: { song: SongResource }) {
   const [audioAvailable, setAudioAvailable] = useState<boolean | null>(null);
+  const [videoAvailable, setVideoAvailable] = useState<boolean | null>(null);
   const [lineIndex, setLineIndex] = useState(0);
 
   useEffect(() => {
     let active = true;
-    fetch(song.audioPath, { method: "HEAD" })
-      .then((response) => { if (active) setAudioAvailable(response.ok); })
-      .catch(() => { if (active) setAudioAvailable(false); });
+    Promise.all([
+      fetch(song.audioPath, { method: "HEAD" }).then((response) => response.ok).catch(() => false),
+      fetch(song.videoPath, { method: "HEAD" }).then((response) => response.ok).catch(() => false)
+    ]).then(([hasAudio, hasVideo]) => {
+      if (active) {
+        setAudioAvailable(hasAudio);
+        setVideoAvailable(hasVideo);
+      }
+    });
     return () => { active = false; };
-  }, [song.audioPath]);
+  }, [song.audioPath, song.videoPath]);
 
   const currentLine = song.lyrics[lineIndex];
 
   return (
     <article className="original-song-card">
       <div className="original-song-heading">
-        <span className="song-cover-art">🎤</span>
+        <span className="song-cover-art">🎬</span>
         <div className="original-song-title">
-          <span className="eyebrow blue">BÀI HÁT NGUYÊN BẢN · TEAM CÔ THÚY</span>
+          <span className="eyebrow blue">BÀI HÁT + VIDEO MINH HỌA · TEAM CÔ THÚY</span>
           <h3>{song.title}</h3>
           <p>{song.note}</p>
           <small>{song.duration} · {song.language}</small>
         </div>
       </div>
 
-      {audioAvailable ? (
+      {videoAvailable ? (
+        <div className="local-song-player song-video-player">
+          <div><strong>🎵 Xem và nghe bài hát</strong><small>Hình minh họa chuyển động, lời tiếng Anh và nghĩa tiếng Việt xuất hiện theo từng đoạn nhạc.</small></div>
+          <video controls playsInline preload="metadata" poster={song.posterPath}>
+            <source src={song.videoPath} type="video/mp4"/>
+            Trình duyệt chưa hỗ trợ phát video.
+          </video>
+        </div>
+      ) : audioAvailable ? (
         <div className="local-song-player">
-          <div><strong>🎵 Bản nhạc của lớp mình</strong><small>Giọng nữ tổng hợp kiểu hát theo nhịp · nhạc nền tự phối · phát trực tiếp trong ứng dụng</small></div>
+          <div><strong>🎵 Nghe bài hát</strong><small>Trong khi video minh họa được tạo, bé có thể nghe bản nhạc và xem lời song ngữ bên dưới.</small></div>
           <audio controls preload="none" src={song.audioPath}>
             Trình duyệt chưa hỗ trợ phát âm thanh.
           </audio>
+          <span className="song-status-pill">Video đang cập nhật</span>
         </div>
       ) : (
         <div className="song-production-status">
           <Headphones size={20}/>
           <div>
-            <strong>11 file MP3 đã tạo xong, đang chờ đưa lên website</strong>
-            <p>Cô tải gói ZIP bài hát lên thư mục assets-upload trên GitHub. Hệ thống sẽ tự nhập 11 bài, kiểm tra tên file và xuất bản trình phát nhạc trực tiếp.</p>
+            <strong>Học liệu âm thanh và video đang được cập nhật</strong>
+            <p>Hệ thống sẽ tự đưa bản nhạc và video minh họa vào đây sau khi hoàn tất xuất bản.</p>
           </div>
-          <span className="song-status-pill">Chờ MP3</span>
+          <span className="song-status-pill">Đang cập nhật</span>
         </div>
       )}
 
