@@ -34,6 +34,10 @@ Trong GitHub, mở **Settings → Pages** và chọn **Build and deployment → 
 Build command: `npm install && npm run build`  
 Output directory: `dist`
 
+## Kho tranh 3D cho 55 từ vựng
+
+The 55 vocabulary illustrations are delivered as individual WebP files in 11 topic folders. Download the pack `Team_Co_Thuy_55_Tranh_3D.zip`, then upload it to `assets-upload/Team_Co_Thuy_55_Tranh_3D.zip` in GitHub. The Pages workflow automatically extracts the ZIP, validates all 55 images, builds the app, and publishes the site. Until the ZIP is uploaded, vocabulary cards show their emoji fallback.
+
 ## Kho học liệu hình ảnh và âm thanh
 
 - `public/assets/illustrations.svg` contains 11 topic-cover symbols and 55 vocabulary flashcard illustrations.
@@ -43,6 +47,10 @@ Output directory: `dist`
 - Audio naming conventions and privacy/copyright notes are documented in `public/assets/audio/README.md`.
 
 For teacher-managed shared uploads and replacements, connect a protected backend/storage service with teacher-only write access. Do not store children's personal information or recordings in the public asset folder.
+
+## Kho bài hát theo 11 chủ đề
+
+The **Bài hát** tab embeds available YouTube music videos inside each topic. Songs remain hosted by their original publishers; the app does not download or rehost copyrighted music. Non-YouTube cultural music resources open their source page. An original topic chant remains available as an optional supplementary activity.
 
 ## Bài hát gợi ý theo 11 chủ đề
 
