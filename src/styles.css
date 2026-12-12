@@ -446,3 +446,91 @@ h2 { color: #087db8; font-size: 28px; margin: 7px 0 4px; font-weight: 900; }
   .asset-audio-status { align-items: flex-start; flex-wrap: wrap; }
   .asset-audio-status .secondary-button { margin-left: 29px; }
 }
+
+
+/* Real 3D vocabulary images loaded from the shared illustration pack */
+.word-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #f1faff, #ffffff);
+}
+.word-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.word-image-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: clamp(42px, 8vw, 68px);
+}
+
+/* Music is the main activity; the original chant is now an optional extra */
+.song-link-grid { align-items: stretch; }
+.song-link-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #ffffff;
+}
+.song-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #e1f5fe;
+}
+.song-video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.song-link-card .song-link-copy {
+  padding: 13px 14px 14px;
+}
+.song-link-card .song-link-copy a {
+  margin-top: 7px;
+}
+.chant-details {
+  border: 1px solid #dceff8;
+  border-radius: 15px;
+  background: #f7fcff;
+  overflow: hidden;
+}
+.chant-details summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 14px 16px;
+  color: #087db8;
+  font-size: 13px;
+  font-weight: 900;
+}
+.chant-details summary::-webkit-details-marker { display: none; }
+.chant-details summary::after {
+  content: "+";
+  float: right;
+  font-size: 18px;
+  line-height: 1;
+}
+.chant-details[open] summary::after { content: "−"; }
+.chant-details .chant-card {
+  margin: 0 12px 12px;
+  padding: 18px;
+}
+@media (max-width: 700px) {
+  .song-link-grid { grid-template-columns: 1fr; }
+  .word-image-wrap { border-radius: 12px; }
+}
