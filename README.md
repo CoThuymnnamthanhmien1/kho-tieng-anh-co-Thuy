@@ -54,6 +54,10 @@ The deployment workflow generates one MP4 for each original song using the exist
 
 Videos are generated at 1280×720, 24 fps, with Vietnamese captions. The output files are placed under `public/assets/music/videos/` and cover images under `public/assets/music/covers/`.
 
+## Bản làm lại bài mẫu 01 – Hello, My School!
+
+The approved revision brief is `public/assets/music/song-01-hello-my-school-v2-production-brief.md`. It uses the traditional public-domain Frère Jacques melody as a reference with a fresh arrangement, a natural female English (US) neural voice delivered rhythmically over the instrumental bed, bilingual lyrics, and a 12-scene storyboard. The new sample must pass the audio/visual synchronization checklist before replacing the existing live version. The brief is prepared; the new neural voice and final synchronized MP4 still need to be generated with a connected audio/video service.
+
 ## Bộ 11 bài hát của Team cô Thúy
 
 Each topic includes original English lyrics, Vietnamese translations, movement suggestions and a local MP3 path in `src/data.ts`. Eleven MP3 tracks have now been generated locally with an offline English female-style synthetic voice (rhythmic sing-song/chant rather than a human singer) and original synthesized accompaniment. Download `Team_Co_Thuy_11_Bai_Hat_MP3.zip` from the conversation, then upload it to `assets-upload/`; GitHub Actions imports and validates all 11 tracks. The website player uses the local MP3 when available. See `public/assets/music/README.md` for the voice/production note.
