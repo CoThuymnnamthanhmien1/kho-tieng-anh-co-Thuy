@@ -1,17 +1,13 @@
-# Upload the 55-image illustration pack here
+# Upload media packs
 
-Place the downloaded file named:
+## 55 vocabulary illustrations
+Upload `Team_Co_Thuy_55_Tranh_3D.zip` here. The Pages workflow extracts and validates 55 WebP files.
 
-`Team_Co_Thuy_55_Tranh_3D.zip`
+## 11 original songs
+After generating and exporting the 11 original songs as MP3, create a ZIP containing the 11 MP3 files at the archive root. Name it exactly:
 
-in this folder (`assets-upload/`) using GitHub's **Add file → Upload files** page.
+`Team_Co_Thuy_11_Bai_Hat_MP3.zip`
 
-After you commit the ZIP to the `main` branch, GitHub Actions automatically:
-1. Extracts the ZIP into `public/assets/vocabulary/`.
-2. Checks that all 55 WebP illustrations are present.
-3. Builds the React app.
-4. Publishes the updated site to GitHub Pages.
+Upload it here. GitHub Actions extracts the tracks into `public/assets/music/`, checks the required topic files, builds the app and publishes the website.
 
-The ZIP contains 55 individual images in 11 topic folders. Do not rename the ZIP unless you also update the workflow path.
-
-Until the ZIP is uploaded, the app keeps its emoji fallback illustrations.
+Do not upload copyrighted songs unless the team has permission. The app's 11 original lyrics are in `src/data.ts`.
