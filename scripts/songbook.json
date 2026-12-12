@@ -1,0 +1,875 @@
+{
+  "title": "Team Co Thuy – 11 illustrated preschool songs",
+  "resolution": "1280x720",
+  "fps": 24,
+  "songs": [
+    {
+      "topicId": 1,
+      "topicTitle": "Trường mầm non",
+      "title": "Hello, My School!",
+      "audioPath": "public/assets/music/song-01-hello-my-school.mp3",
+      "videoPath": "public/assets/music/videos/song-01-hello-my-school.mp4",
+      "lyrics": [
+        {
+          "english": "Good morning, good morning,",
+          "vietnamese": "Chào buổi sáng, chào buổi sáng,"
+        },
+        {
+          "english": "Hello, my school!",
+          "vietnamese": "Xin chào ngôi trường của con!"
+        },
+        {
+          "english": "Hello, teacher,",
+          "vietnamese": "Con chào cô giáo,"
+        },
+        {
+          "english": "You are so cool!",
+          "vietnamese": "Cô thật tuyệt vời!"
+        },
+        {
+          "english": "Hello, hello, clap your hands!",
+          "vietnamese": "Xin chào, xin chào, cùng vỗ tay!"
+        },
+        {
+          "english": "Hello, hello, all my friends!",
+          "vietnamese": "Xin chào, xin chào, các bạn của tôi!"
+        },
+        {
+          "english": "We sing, we play,",
+          "vietnamese": "Chúng mình cùng hát, cùng chơi,"
+        },
+        {
+          "english": "We learn every day!",
+          "vietnamese": "Chúng mình học tập mỗi ngày!"
+        },
+        {
+          "english": "I love my school, hooray!",
+          "vietnamese": "Con yêu trường con, thật vui quá!"
+        }
+      ],
+      "words": [
+        {
+          "english": "School",
+          "vietnamese": "Trường học",
+          "image": "public/assets/vocabulary/topic-1/school.webp"
+        },
+        {
+          "english": "Teacher",
+          "vietnamese": "Cô giáo",
+          "image": "public/assets/vocabulary/topic-1/teacher.webp"
+        },
+        {
+          "english": "Friend",
+          "vietnamese": "Bạn bè",
+          "image": "public/assets/vocabulary/topic-1/friend.webp"
+        },
+        {
+          "english": "Book",
+          "vietnamese": "Quyển sách",
+          "image": "public/assets/vocabulary/topic-1/book.webp"
+        },
+        {
+          "english": "Bag",
+          "vietnamese": "Cặp sách",
+          "image": "public/assets/vocabulary/topic-1/bag.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "topicId": 2,
+      "topicTitle": "Bản thân bé",
+      "title": "This Is Me!",
+      "audioPath": "public/assets/music/song-02-this-is-me.mp3",
+      "videoPath": "public/assets/music/videos/song-02-this-is-me.mp4",
+      "lyrics": [
+        {
+          "english": "This is my face,",
+          "vietnamese": "Đây là khuôn mặt của con,"
+        },
+        {
+          "english": "This is my nose,",
+          "vietnamese": "Đây là cái mũi của con,"
+        },
+        {
+          "english": "These are my eyes,",
+          "vietnamese": "Đây là đôi mắt của con,"
+        },
+        {
+          "english": "And ten little toes!",
+          "vietnamese": "Và mười ngón chân bé xinh!"
+        },
+        {
+          "english": "Clap your hands, one, two, three!",
+          "vietnamese": "Vỗ tay nào, một, hai, ba!"
+        },
+        {
+          "english": "Smile and say, This is me!",
+          "vietnamese": "Mỉm cười và nói: Đây là con!"
+        },
+        {
+          "english": "Touch your nose, touch your eyes,",
+          "vietnamese": "Chạm vào mũi, chạm vào mắt,"
+        },
+        {
+          "english": "I'm so happy, what a surprise!",
+          "vietnamese": "Con thật vui, vui biết bao!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Face",
+          "vietnamese": "Khuôn mặt",
+          "image": "public/assets/vocabulary/topic-2/face.webp"
+        },
+        {
+          "english": "Eyes",
+          "vietnamese": "Đôi mắt",
+          "image": "public/assets/vocabulary/topic-2/eyes.webp"
+        },
+        {
+          "english": "Nose",
+          "vietnamese": "Cái mũi",
+          "image": "public/assets/vocabulary/topic-2/nose.webp"
+        },
+        {
+          "english": "Hands",
+          "vietnamese": "Đôi bàn tay",
+          "image": "public/assets/vocabulary/topic-2/hands.webp"
+        },
+        {
+          "english": "Happy",
+          "vietnamese": "Vui vẻ",
+          "image": "public/assets/vocabulary/topic-2/happy.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        2,
+        1,
+        3,
+        3,
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "topicId": 3,
+      "topicTitle": "Gia đình bé",
+      "title": "My Lovely Family",
+      "audioPath": "public/assets/music/song-03-my-lovely-family.mp3",
+      "videoPath": "public/assets/music/videos/song-03-my-lovely-family.mp4",
+      "lyrics": [
+        {
+          "english": "This is my mother,",
+          "vietnamese": "Đây là mẹ của con,"
+        },
+        {
+          "english": "This is my father,",
+          "vietnamese": "Đây là bố của con,"
+        },
+        {
+          "english": "This is my grandma,",
+          "vietnamese": "Đây là bà của con,"
+        },
+        {
+          "english": "This is my grandpa.",
+          "vietnamese": "Đây là ông của con."
+        },
+        {
+          "english": "I love my family,",
+          "vietnamese": "Con yêu gia đình của con,"
+        },
+        {
+          "english": "My family loves me!",
+          "vietnamese": "Gia đình cũng yêu con!"
+        },
+        {
+          "english": "We hug and smile,",
+          "vietnamese": "Chúng ta ôm nhau và mỉm cười,"
+        },
+        {
+          "english": "Together happily!",
+          "vietnamese": "Cùng nhau thật hạnh phúc!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Mother",
+          "vietnamese": "Mẹ",
+          "image": "public/assets/vocabulary/topic-3/mother.webp"
+        },
+        {
+          "english": "Father",
+          "vietnamese": "Bố",
+          "image": "public/assets/vocabulary/topic-3/father.webp"
+        },
+        {
+          "english": "Baby",
+          "vietnamese": "Em bé",
+          "image": "public/assets/vocabulary/topic-3/baby.webp"
+        },
+        {
+          "english": "Grandma",
+          "vietnamese": "Bà",
+          "image": "public/assets/vocabulary/topic-3/grandma.webp"
+        },
+        {
+          "english": "Grandpa",
+          "vietnamese": "Ông",
+          "image": "public/assets/vocabulary/topic-3/grandpa.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        1,
+        3,
+        4,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "topicId": 4,
+      "topicTitle": "Nghề nghiệp",
+      "title": "What Do You Want To Be?",
+      "audioPath": "public/assets/music/song-04-what-do-you-want-to-be.mp3",
+      "videoPath": "public/assets/music/videos/song-04-what-do-you-want-to-be.mp4",
+      "lyrics": [
+        {
+          "english": "Teacher teaches,",
+          "vietnamese": "Cô giáo dạy học,"
+        },
+        {
+          "english": "Doctor cares,",
+          "vietnamese": "Bác sĩ chăm sóc mọi người,"
+        },
+        {
+          "english": "Farmer grows,",
+          "vietnamese": "Bác nông dân trồng trọt,"
+        },
+        {
+          "english": "Food to share!",
+          "vietnamese": "Có thức ăn cho mọi nhà!"
+        },
+        {
+          "english": "What do you want to be?",
+          "vietnamese": "Con muốn trở thành ai?"
+        },
+        {
+          "english": "What do you want to be?",
+          "vietnamese": "Con muốn trở thành ai?"
+        },
+        {
+          "english": "A teacher, a doctor,",
+          "vietnamese": "Một cô giáo, một bác sĩ,"
+        },
+        {
+          "english": "A farmer like me!",
+          "vietnamese": "Hay một bác nông dân!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Teacher",
+          "vietnamese": "Giáo viên",
+          "image": "public/assets/vocabulary/topic-4/teacher.webp"
+        },
+        {
+          "english": "Doctor",
+          "vietnamese": "Bác sĩ",
+          "image": "public/assets/vocabulary/topic-4/doctor.webp"
+        },
+        {
+          "english": "Farmer",
+          "vietnamese": "Nông dân",
+          "image": "public/assets/vocabulary/topic-4/farmer.webp"
+        },
+        {
+          "english": "Cook",
+          "vietnamese": "Đầu bếp",
+          "image": "public/assets/vocabulary/topic-4/cook.webp"
+        },
+        {
+          "english": "Police officer",
+          "vietnamese": "Cảnh sát",
+          "image": "public/assets/vocabulary/topic-4/police-officer.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "topicId": 5,
+      "topicTitle": "Động vật",
+      "title": "Animals Around Us",
+      "audioPath": "public/assets/music/song-05-animals-around-us.mp3",
+      "videoPath": "public/assets/music/videos/song-05-animals-around-us.mp4",
+      "lyrics": [
+        {
+          "english": "Little cat says meow, meow, meow!",
+          "vietnamese": "Mèo con kêu meo, meo, meo!"
+        },
+        {
+          "english": "Little dog says woof, woof, woof!",
+          "vietnamese": "Chó con sủa gâu, gâu, gâu!"
+        },
+        {
+          "english": "Birds fly up into the sky,",
+          "vietnamese": "Chim bay cao trên bầu trời,"
+        },
+        {
+          "english": "Little fish swim by and by!",
+          "vietnamese": "Cá nhỏ bơi lội tung tăng!"
+        },
+        {
+          "english": "Animals, animals, everywhere!",
+          "vietnamese": "Các con vật ở khắp mọi nơi!"
+        },
+        {
+          "english": "Big and small, we love and care!",
+          "vietnamese": "To hay nhỏ, chúng mình đều yêu quý!"
+        },
+        {
+          "english": "Jump like a frog, flap like a bird,",
+          "vietnamese": "Nhảy như ếch, vỗ cánh như chim,"
+        },
+        {
+          "english": "Let's say animal names we have learned!",
+          "vietnamese": "Cùng đọc tên các con vật đã học!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Cat",
+          "vietnamese": "Con mèo",
+          "image": "public/assets/vocabulary/topic-5/cat.webp"
+        },
+        {
+          "english": "Dog",
+          "vietnamese": "Con chó",
+          "image": "public/assets/vocabulary/topic-5/dog.webp"
+        },
+        {
+          "english": "Bird",
+          "vietnamese": "Con chim",
+          "image": "public/assets/vocabulary/topic-5/bird.webp"
+        },
+        {
+          "english": "Fish",
+          "vietnamese": "Con cá",
+          "image": "public/assets/vocabulary/topic-5/fish.webp"
+        },
+        {
+          "english": "Elephant",
+          "vietnamese": "Con voi",
+          "image": "public/assets/vocabulary/topic-5/elephant.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "topicId": 6,
+      "topicTitle": "Thực vật",
+      "title": "Little Garden",
+      "audioPath": "public/assets/music/song-06-little-garden.mp3",
+      "videoPath": "public/assets/music/videos/song-06-little-garden.mp4",
+      "lyrics": [
+        {
+          "english": "Little seed, little seed,",
+          "vietnamese": "Hạt giống nhỏ, hạt giống nhỏ,"
+        },
+        {
+          "english": "Grow, grow, grow!",
+          "vietnamese": "Lớn lên, lớn lên nào!"
+        },
+        {
+          "english": "Little flower, little flower,",
+          "vietnamese": "Bông hoa nhỏ, bông hoa nhỏ,"
+        },
+        {
+          "english": "Bloom and glow!",
+          "vietnamese": "Nở hoa thật xinh!"
+        },
+        {
+          "english": "Green tree, pretty flower,",
+          "vietnamese": "Cây xanh, bông hoa đẹp,"
+        },
+        {
+          "english": "Grow and grow every hour!",
+          "vietnamese": "Cùng lớn lên từng ngày!"
+        },
+        {
+          "english": "Apple red, banana yellow,",
+          "vietnamese": "Táo màu đỏ, chuối màu vàng,"
+        },
+        {
+          "english": "I love my garden, hello!",
+          "vietnamese": "Con yêu khu vườn của con!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Tree",
+          "vietnamese": "Cây xanh",
+          "image": "public/assets/vocabulary/topic-6/tree.webp"
+        },
+        {
+          "english": "Flower",
+          "vietnamese": "Bông hoa",
+          "image": "public/assets/vocabulary/topic-6/flower.webp"
+        },
+        {
+          "english": "Leaf",
+          "vietnamese": "Lá cây",
+          "image": "public/assets/vocabulary/topic-6/leaf.webp"
+        },
+        {
+          "english": "Apple",
+          "vietnamese": "Quả táo",
+          "image": "public/assets/vocabulary/topic-6/apple.webp"
+        },
+        {
+          "english": "Banana",
+          "vietnamese": "Quả chuối",
+          "image": "public/assets/vocabulary/topic-6/banana.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "topicId": 7,
+      "topicTitle": "Giao thông",
+      "title": "Let's Go, Let's Go!",
+      "audioPath": "public/assets/music/song-07-lets-go.mp3",
+      "videoPath": "public/assets/music/videos/song-07-lets-go.mp4",
+      "lyrics": [
+        {
+          "english": "Here comes a car, beep, beep, beep!",
+          "vietnamese": "Ô tô đang đến, bim, bim, bim!"
+        },
+        {
+          "english": "Here comes a bus, big and sweet!",
+          "vietnamese": "Xe buýt đang đến, thật to và đẹp!"
+        },
+        {
+          "english": "Here comes a train, choo, choo, choo!",
+          "vietnamese": "Tàu hỏa đang đến, xình, xịch, xình!"
+        },
+        {
+          "english": "Here comes a boat, sailing through!",
+          "vietnamese": "Thuyền đang đi, lướt trên dòng nước!"
+        },
+        {
+          "english": "Let's go, let's go, on our way!",
+          "vietnamese": "Cùng đi nào, trên đường của chúng ta!"
+        },
+        {
+          "english": "Stop and look before we play!",
+          "vietnamese": "Dừng lại và quan sát trước khi đi!"
+        },
+        {
+          "english": "Red means stop, green means go,",
+          "vietnamese": "Đèn đỏ dừng lại, đèn xanh được đi,"
+        },
+        {
+          "english": "Safety first, we all should know!",
+          "vietnamese": "An toàn là điều đầu tiên cần nhớ!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Car",
+          "vietnamese": "Ô tô",
+          "image": "public/assets/vocabulary/topic-7/car.webp"
+        },
+        {
+          "english": "Bus",
+          "vietnamese": "Xe buýt",
+          "image": "public/assets/vocabulary/topic-7/bus.webp"
+        },
+        {
+          "english": "Bike",
+          "vietnamese": "Xe đạp",
+          "image": "public/assets/vocabulary/topic-7/bike.webp"
+        },
+        {
+          "english": "Train",
+          "vietnamese": "Tàu hỏa",
+          "image": "public/assets/vocabulary/topic-7/train.webp"
+        },
+        {
+          "english": "Boat",
+          "vietnamese": "Thuyền",
+          "image": "public/assets/vocabulary/topic-7/boat.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "topicId": 8,
+      "topicTitle": "Tết",
+      "title": "Happy Tet, Happy New Year!",
+      "audioPath": "public/assets/music/song-08-happy-tet.mp3",
+      "videoPath": "public/assets/music/videos/song-08-happy-tet.mp4",
+      "lyrics": [
+        {
+          "english": "Peach blossoms pink,",
+          "vietnamese": "Hoa đào màu hồng,"
+        },
+        {
+          "english": "Apricot flowers yellow,",
+          "vietnamese": "Hoa mai màu vàng,"
+        },
+        {
+          "english": "Banh chung on the table,",
+          "vietnamese": "Bánh chưng trên bàn,"
+        },
+        {
+          "english": "Hello, hello!",
+          "vietnamese": "Xin chào, xin chào!"
+        },
+        {
+          "english": "Happy Tet, happy New Year!",
+          "vietnamese": "Chúc mừng Tết, chúc mừng năm mới!"
+        },
+        {
+          "english": "Smiles and laughter everywhere!",
+          "vietnamese": "Nụ cười và tiếng cười khắp nơi!"
+        },
+        {
+          "english": "Lucky money, family near,",
+          "vietnamese": "Lì xì và gia đình sum vầy,"
+        },
+        {
+          "english": "We love Tet, we love this year!",
+          "vietnamese": "Chúng mình yêu Tết, yêu năm mới này!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Peach blossom",
+          "vietnamese": "Hoa đào",
+          "image": "public/assets/vocabulary/topic-8/peach-blossom.webp"
+        },
+        {
+          "english": "Apricot blossom",
+          "vietnamese": "Hoa mai",
+          "image": "public/assets/vocabulary/topic-8/apricot-blossom.webp"
+        },
+        {
+          "english": "Lucky money",
+          "vietnamese": "Lì xì",
+          "image": "public/assets/vocabulary/topic-8/lucky-money.webp"
+        },
+        {
+          "english": "Banh chung",
+          "vietnamese": "Bánh chưng",
+          "image": "public/assets/vocabulary/topic-8/banh-chung.webp"
+        },
+        {
+          "english": "Fireworks",
+          "vietnamese": "Pháo hoa",
+          "image": "public/assets/vocabulary/topic-8/fireworks.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        1,
+        3,
+        3,
+        2,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "topicId": 9,
+      "topicTitle": "Hiện tượng tự nhiên",
+      "title": "How's the Weather?",
+      "audioPath": "public/assets/music/song-09-hows-the-weather.mp3",
+      "videoPath": "public/assets/music/videos/song-09-hows-the-weather.mp4",
+      "lyrics": [
+        {
+          "english": "Sunny, sunny, shining bright!",
+          "vietnamese": "Trời nắng, trời nắng, sáng rực rỡ!"
+        },
+        {
+          "english": "Rainy, rainy, drops of light!",
+          "vietnamese": "Trời mưa, trời mưa, giọt mưa rơi!"
+        },
+        {
+          "english": "Windy, windy, blow, blow, blow!",
+          "vietnamese": "Gió thổi, gió thổi, vi vu!"
+        },
+        {
+          "english": "Cloudy clouds are moving slow!",
+          "vietnamese": "Mây trôi, mây trôi thật chậm!"
+        },
+        {
+          "english": "How's the weather today?",
+          "vietnamese": "Thời tiết hôm nay thế nào?"
+        },
+        {
+          "english": "Look outside and come and play!",
+          "vietnamese": "Nhìn ra ngoài và cùng vui chơi!"
+        },
+        {
+          "english": "Rainbow colors in the sky,",
+          "vietnamese": "Cầu vồng nhiều màu trên trời,"
+        },
+        {
+          "english": "Red and yellow, shining high!",
+          "vietnamese": "Đỏ và vàng rực rỡ trên cao!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Sunny",
+          "vietnamese": "Có nắng",
+          "image": "public/assets/vocabulary/topic-9/sunny.webp"
+        },
+        {
+          "english": "Rainy",
+          "vietnamese": "Có mưa",
+          "image": "public/assets/vocabulary/topic-9/rainy.webp"
+        },
+        {
+          "english": "Windy",
+          "vietnamese": "Có gió",
+          "image": "public/assets/vocabulary/topic-9/windy.webp"
+        },
+        {
+          "english": "Cloudy",
+          "vietnamese": "Nhiều mây",
+          "image": "public/assets/vocabulary/topic-9/cloudy.webp"
+        },
+        {
+          "english": "Rainbow",
+          "vietnamese": "Cầu vồng",
+          "image": "public/assets/vocabulary/topic-9/rainbow.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0,
+        4,
+        4
+      ]
+    },
+    {
+      "topicId": 10,
+      "topicTitle": "Quê hương, đất nước, Bác Hồ",
+      "title": "I Love Vietnam",
+      "audioPath": "public/assets/music/song-10-i-love-vietnam.mp3",
+      "videoPath": "public/assets/music/videos/song-10-i-love-vietnam.mp4",
+      "lyrics": [
+        {
+          "english": "Vietnam, Vietnam,",
+          "vietnamese": "Việt Nam, Việt Nam,"
+        },
+        {
+          "english": "My lovely home!",
+          "vietnamese": "Quê hương thân yêu của con!"
+        },
+        {
+          "english": "Green mountains, blue rivers,",
+          "vietnamese": "Núi xanh, sông biếc,"
+        },
+        {
+          "english": "Wherever I roam.",
+          "vietnamese": "Dù đi đâu con vẫn nhớ."
+        },
+        {
+          "english": "I love Vietnam,",
+          "vietnamese": "Con yêu Việt Nam,"
+        },
+        {
+          "english": "My country so dear!",
+          "vietnamese": "Đất nước thân thương của con!"
+        },
+        {
+          "english": "A red flag, a yellow star,",
+          "vietnamese": "Lá cờ đỏ, ngôi sao vàng,"
+        },
+        {
+          "english": "Uncle Ho, we remember you,",
+          "vietnamese": "Chúng cháu luôn nhớ ơn Bác Hồ,"
+        },
+        {
+          "english": "We love our country, yes, we do!",
+          "vietnamese": "Chúng cháu yêu đất nước Việt Nam!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Vietnam",
+          "vietnamese": "Việt Nam",
+          "image": "public/assets/vocabulary/topic-10/vietnam.webp"
+        },
+        {
+          "english": "Flag",
+          "vietnamese": "Lá cờ",
+          "image": "public/assets/vocabulary/topic-10/flag.webp"
+        },
+        {
+          "english": "Map",
+          "vietnamese": "Bản đồ",
+          "image": "public/assets/vocabulary/topic-10/map.webp"
+        },
+        {
+          "english": "River",
+          "vietnamese": "Dòng sông",
+          "image": "public/assets/vocabulary/topic-10/river.webp"
+        },
+        {
+          "english": "Uncle Ho",
+          "vietnamese": "Bác Hồ",
+          "image": "public/assets/vocabulary/topic-10/uncle-ho.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        0,
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "topicId": 11,
+      "topicTitle": "Trường tiểu học",
+      "title": "Welcome to Primary School!",
+      "audioPath": "public/assets/music/song-11-primary-school.mp3",
+      "videoPath": "public/assets/music/videos/song-11-primary-school.mp4",
+      "lyrics": [
+        {
+          "english": "My pencil, my book,",
+          "vietnamese": "Bút chì của con, quyển sách của con,"
+        },
+        {
+          "english": "My bag is ready!",
+          "vietnamese": "Chiếc cặp đã sẵn sàng!"
+        },
+        {
+          "english": "My classroom is waiting,",
+          "vietnamese": "Lớp học đang chờ đón,"
+        },
+        {
+          "english": "I'm happy and steady!",
+          "vietnamese": "Con vui vẻ và tự tin!"
+        },
+        {
+          "english": "Primary school, here I come!",
+          "vietnamese": "Trường tiểu học ơi, con đến đây!"
+        },
+        {
+          "english": "Learning and having fun!",
+          "vietnamese": "Cùng học tập và vui chơi!"
+        },
+        {
+          "english": "Read and write, sing and play,",
+          "vietnamese": "Đọc và viết, hát và chơi,"
+        },
+        {
+          "english": "I am ready for a brand-new day!",
+          "vietnamese": "Con sẵn sàng cho một ngày mới!"
+        }
+      ],
+      "words": [
+        {
+          "english": "Primary school",
+          "vietnamese": "Trường tiểu học",
+          "image": "public/assets/vocabulary/topic-11/primary-school.webp"
+        },
+        {
+          "english": "Classroom",
+          "vietnamese": "Lớp học",
+          "image": "public/assets/vocabulary/topic-11/classroom.webp"
+        },
+        {
+          "english": "Student",
+          "vietnamese": "Học sinh",
+          "image": "public/assets/vocabulary/topic-11/student.webp"
+        },
+        {
+          "english": "Pencil",
+          "vietnamese": "Bút chì",
+          "image": "public/assets/vocabulary/topic-11/pencil.webp"
+        },
+        {
+          "english": "Ruler",
+          "vietnamese": "Thước kẻ",
+          "image": "public/assets/vocabulary/topic-11/ruler.webp"
+        }
+      ],
+      "lineImageIndexes": [
+        3,
+        4,
+        2,
+        1,
+        0,
+        0,
+        4,
+        0
+      ]
+    }
+  ]
+}
