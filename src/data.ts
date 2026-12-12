@@ -363,7 +363,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "How is the weather today? It is sunny.", vietnamese: "Hôm nay thời tiết thế nào? Trời có nắng." }
   },
   10: {
-    songs: [{"title":"Ai yêu Bác Hồ Chí Minh hơn thiếu niên nhi đồng","artist":"Phong Nhã – tư liệu giới thiệu của Thông tấn xã Việt Nam","url":"https://nvsk.vnanet.vn/print/video-10-ca-khuc-hay-nhat-ve-chu-tich-ho-chi-minh-lam-lay-dong-nguoi-nghe-113037.vna","language":"Tiếng Việt","note":"Bài hát giáo dục tình cảm kính yêu Bác Hồ; giáo viên/phụ huynh mở trang nguồn và chọn bản phù hợp."},{"title":"I Love Vietnam – bài hát thiếu nhi","artist":"Tìm video phù hợp trên YouTube","url":"https://www.youtube.com/results?search_query=I+Love+Vietnam+children+song+Vietnam","language":"Tiếng Anh / Tiếng Việt","note":"Liên kết tìm kiếm để giáo viên chọn video phù hợp về tình yêu quê hương, đất nước."}],
+    songs: [{"title":"Ai yêu Bác Hồ Chí Minh hơn thiếu niên nhi đồng","artist":"Phong Nhã – MV do Trịnh Minh Quân thực hiện","url":"https://www.youtube.com/watch?v=_B-GCQuH6O0","videoId":"_B-GCQuH6O0","language":"Tiếng Việt","note":"MV có sự tham gia của đông đảo thiếu nhi; giáo dục tình cảm kính yêu Bác Hồ."},{"title":"I Love Vietnam – bài hát thiếu nhi","artist":"Tìm video phù hợp trên YouTube","url":"https://www.youtube.com/results?search_query=I+Love+Vietnam+children+song+Vietnam","language":"Tiếng Anh / Tiếng Việt","note":"Liên kết tìm kiếm để giáo viên chọn video phù hợp về tình yêu quê hương, đất nước."}],
     goal: "Bé làm quen với tên đất nước Việt Nam, lá cờ, quê hương và hình ảnh Bác Hồ qua nội dung phù hợp lứa tuổi.",
     words: [
       { english: "Vietnam", vietnamese: "Việt Nam", emoji: "🇻🇳", pronunciation: "/ˌvjetˈnɑːm/" },
