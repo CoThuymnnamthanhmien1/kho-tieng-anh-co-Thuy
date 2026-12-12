@@ -33,3 +33,18 @@ Upload the ZIP named `Team_Co_Thuy_11_Bai_Hat_MP3.zip` to `assets-upload/` in th
 ## Rights and privacy
 
 The lyrics and backing arrangement were created for this app. Do not add copyrighted third-party songs without permission. Do not include children's names, voices or personal information in the audio assets.
+
+
+## Illustrated MP4 videos
+
+The GitHub Pages workflow runs `scripts/generate_song_videos.py` after importing the 11 MP3s and 55 vocabulary images. It creates one 720p MP4 per topic with:
+- A title card for the topic and song.
+- The existing MP3 as the soundtrack.
+- One English lyric line and Vietnamese translation per visual scene.
+- The corresponding vocabulary illustration for each lyric line.
+- Gentle Ken Burns zoom movement and a closing "Great job!" card.
+
+Video output: `public/assets/music/videos/`  
+Poster output: `public/assets/music/covers/`
+
+The MP4 files are generated in the deployment artifact, not committed as large binary files to Git.
