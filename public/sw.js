@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-team-co-thuy-v1";
+const CACHE_NAME = "english-team-co-thuy-v2";
 const APP_BASE = self.registration.scope;
 const APP_SHELL = [
   APP_BASE,
@@ -31,6 +31,21 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Always ask the network for the latest page shell; fall back to cache offline.
+  if (request.mode === "navigate") {
+    event.respondWith(
+      fetch(request).then((response) => {
+        if (response && response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(APP_BASE, copy));
+        }
+        return response;
+      }).catch(() => caches.match(APP_BASE))
+    );
+    return;
+  }
+
+  // Cache static same-origin resources after first successful request.
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;
