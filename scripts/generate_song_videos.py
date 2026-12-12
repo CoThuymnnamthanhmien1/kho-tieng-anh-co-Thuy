@@ -74,14 +74,13 @@ def fitted_lines(draw: ImageDraw.ImageDraw, text: str, max_width: int, start_siz
 
 def make_gradient() -> Image.Image:
     image = Image.new("RGB", (WIDTH, HEIGHT))
-    pixels = image.load()
+    draw = ImageDraw.Draw(image)
     top = (225, 245, 254)
     bottom = (247, 252, 255)
     for y in range(HEIGHT):
         t = y / max(1, HEIGHT - 1)
         color = tuple(int(top[i] * (1 - t) + bottom[i] * t) for i in range(3))
-        for x in range(WIDTH):
-            pixels[x, y] = color
+        draw.line((0, y, WIDTH, y), fill=color)
     return image
 
 
