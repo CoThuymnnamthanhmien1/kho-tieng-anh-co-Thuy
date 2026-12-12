@@ -525,7 +525,7 @@ export default function App() {
               </div>
               <div className="asset-audio-status">
                 <Volume2 size={18}/>
-                <div><strong>Âm thanh phát âm</strong><p>Ứng dụng hiện dùng giọng đọc tiếng Anh có sẵn trên trình duyệt. Bộ danh mục đã chuẩn bị 55 từ và 33 câu; file MP3 thu âm riêng sẽ được bổ sung sau.</p></div>
+                <div><strong>Âm thanh phát âm</strong><p>Đã chuẩn bị 88 file MP3 phát âm tổng hợp (55 từ và 33 câu), được tạo tự động khi xuất bản ứng dụng. Nếu MP3 không tải được, ứng dụng sẽ dùng giọng đọc tiếng Anh của trình duyệt.</p></div>
                 <button className="secondary-button" onClick={() => speakEnglish("Hello, little friends! Welcome to English class.")}>Nghe thử</button>
               </div>
             </section>
