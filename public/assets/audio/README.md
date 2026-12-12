@@ -1,37 +1,50 @@
 # Audio library – Team cô Thúy
 
-This folder reserves the audio library for the 11 preschool English topics.
+## Audio files
 
-## Current state
+The application uses 88 separate MP3 pronunciation files:
 
-- 55 vocabulary audio scripts are indexed in `manifest.json`.
-- 33 phrase audio scripts are indexed in `manifest.json`.
-- The app currently uses the browser's English SpeechSynthesis voice as a free fallback.
-- No MP3 files have been generated or uploaded yet.
+- 55 vocabulary words across 11 topics.
+- 33 short English phrases across 11 topics.
+- File names and topic mapping are listed in `manifest.json`.
 
-## MP3 naming convention
+## Automatic generation
 
-Use MP3 files with a clear, slow English voice suitable for preschool children.
+The GitHub Pages workflow installs `espeak-ng` and `lame`, then runs:
 
-- Voice: English (US), warm, clear, friendly, moderate-slow pace.
-- Suggested sample rate: 44.1 kHz.
-- Keep each vocabulary word and each short phrase in its own file.
-- Do not include a child's name, voice, or personal information.
-
-Example:
-```
-topic-1/words/school.mp3
-topic-1/words/teacher.mp3
-topic-1/phrases/hello-teacher.mp3
-topic-1/phrases/this-is-my-school.mp3
+```bash
+python3 scripts/generate_audio.py
 ```
 
-The app checks for the MP3 file first. If the file is not present, it falls back to browser SpeechSynthesis.
+The script generates MP3 files under:
+
+```
+public/assets/audio/topic-1/words/
+public/assets/audio/topic-1/phrases/
+...
+public/assets/audio/topic-11/words/
+public/assets/audio/topic-11/phrases/
+```
+
+The files are generated during deployment and included in the published Pages artifact. They are not committed as binary files in the Git repository.
+
+## Voice and quality
+
+The first audio pack uses an offline synthetic English (US) voice with an eSpeak NG female voice variant, slower pace (132 words per minute) and raised pitch for preschool practice. This is a computer-generated voice, not a human native-speaker studio recording. It is suitable as a low-cost first version and can later be replaced with teacher-approved human or premium TTS audio.
+
+## App playback
+
+The app attempts to play the MP3 file first. If the MP3 is unavailable or the browser cannot play it, the app falls back to the browser's English SpeechSynthesis voice.
+
+## Naming convention
+
+Examples:
+
+- `topic-1/words/school.mp3`
+- `topic-1/words/teacher.mp3`
+- `topic-1/phrases/hello-teacher.mp3`
+- `topic-1/phrases/this-is-my-school.mp3`
 
 ## Copyright and privacy
 
-Only upload audio that the school/team owns or has permission to use. For songs, prefer official video links or original/licensed recordings. Do not upload recordings of children without the required permissions and safeguards.
-
-## Future shared uploads
-
-To let teachers upload and replace audio from the admin screen, connect a protected backend and storage service (for example, Supabase Storage) with teacher-only write permissions. The public app should have read-only access to approved learning materials.
+Only use audio the school/team owns or has permission to use. Song videos remain external links; do not download and republish copyrighted songs without permission. Do not include children's names, voices, photographs or personal information in these audio assets.
