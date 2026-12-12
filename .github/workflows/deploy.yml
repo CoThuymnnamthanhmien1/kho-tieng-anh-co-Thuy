@@ -58,6 +58,11 @@ jobs:
           else
             echo "Illustration ZIP not uploaded yet; the app will show emoji fallbacks."
           fi
+      - name: Generate 11 illustrated song videos
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core python3-pil
+          python3 scripts/generate_song_videos.py
       - name: Install dependencies
         run: npm install
       - name: Build application
