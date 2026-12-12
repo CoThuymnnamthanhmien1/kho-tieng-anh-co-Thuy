@@ -34,6 +34,16 @@ Trong GitHub, mở **Settings → Pages** và chọn **Build and deployment → 
 Build command: `npm install && npm run build`  
 Output directory: `dist`
 
+## Kho học liệu hình ảnh và âm thanh
+
+- `public/assets/illustrations.svg` contains 11 topic-cover symbols and 55 vocabulary flashcard illustrations.
+- The application displays these illustrations in topic cards, topic detail headers, vocabulary cards, and the teacher's media-library overview.
+- `public/assets/audio/manifest.json` indexes 55 vocabulary pronunciations and 33 phrase recordings.
+- The app checks for an MP3 in the documented path first; if no MP3 is present, it uses browser SpeechSynthesis. The 88 MP3 files have not yet been generated or uploaded.
+- Audio naming conventions and privacy/copyright notes are documented in `public/assets/audio/README.md`.
+
+For teacher-managed shared uploads and replacements, connect a protected backend/storage service with teacher-only write access. Do not store children's personal information or recordings in the public asset folder.
+
 ## Bài hát gợi ý theo 11 chủ đề
 
 Mỗi chủ đề có danh sách liên kết video tham khảo trong mục **Bài hát**. Các liên kết mở nội dung bên ngoài (chủ yếu YouTube); ứng dụng không lưu trữ hoặc phân phối lại tệp nhạc. Giáo viên/phụ huynh cần xem trước, đồng hành cùng trẻ và kiểm tra điều kiện sử dụng của từng video.
