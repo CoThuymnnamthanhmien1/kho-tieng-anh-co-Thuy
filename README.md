@@ -48,11 +48,9 @@ The 55 vocabulary illustrations are delivered as individual WebP files in 11 top
 
 For teacher-managed shared uploads and replacements, connect a protected backend/storage service with teacher-only write access. Do not store children's personal information or recordings in the public asset folder.
 
-## Bộ 11 bài hát nguyên bản của Team cô Thúy
+## Bộ 11 bài hát của Team cô Thúy
 
-Each topic includes an original English song title, bilingual lyrics, suggested movements and a reserved local MP3 path in `src/data.ts`. The song tab displays lyrics and movement cues without sending children to YouTube. Once the 11 sung MP3 files are produced, upload `Team_Co_Thuy_11_Bai_Hat_MP3.zip` to `assets-upload/`; GitHub Actions imports and validates all 11 tracks. See `public/assets/music/song-production-brief.md` for the production direction.
-
-The sung MP3 tracks have not yet been generated. Until then, the app shows bilingual lyrics and browser speech as a pronunciation aid, not as a musical recording.
+Each topic includes original English lyrics, Vietnamese translations, movement suggestions and a local MP3 path in `src/data.ts`. Eleven MP3 tracks have now been generated locally with an offline English female-style synthetic voice (rhythmic sing-song/chant rather than a human singer) and original synthesized accompaniment. Download `Team_Co_Thuy_11_Bai_Hat_MP3.zip` from the conversation, then upload it to `assets-upload/`; GitHub Actions imports and validates all 11 tracks. The website player uses the local MP3 when available. See `public/assets/music/README.md` for the voice/production note.
 
 ## Kho bài hát theo 11 chủ đề
 
