@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import {
-  ArrowLeft, ArrowRight, BookOpen, CheckCircle2, GraduationCap,
+  ArrowLeft, ArrowRight, BookOpen, CheckCircle2, ExternalLink, GraduationCap,
   Heart, Headphones, LockKeyhole, Pencil, Plus, RotateCcw, Save,
   ShieldCheck, Sparkles, Star, Trash2, Volume2, Users, Music,
   Target, Gamepad2, Lightbulb, Home
@@ -343,16 +343,44 @@ export default function App() {
                       )}
 
                       {section === "Bài hát" && (
-                        <div className="chant-card">
-                          <span className="large-emoji">🎵</span>
-                          <span className="eyebrow blue">VÈ TIẾNG ANH TỰ BIÊN SOẠN</span>
-                          <h3>Let's sing and move!</h3>
-                          <p className="chant-note">Cô đọc theo nhịp vui tươi, kết hợp vỗ tay hoặc vận động minh họa.</p>
-                          <div className="chant-lines">
-                            {learning.chant.map((line, index) => <p key={index}>{line}</p>)}
+                        <div className="songs-section">
+                          <div className="chant-card">
+                            <span className="large-emoji">🎵</span>
+                            <span className="eyebrow blue">VÈ TIẾNG ANH TỰ BIÊN SOẠN</span>
+                            <h3>Let's sing and move!</h3>
+                            <p className="chant-note">Cô đọc theo nhịp vui tươi, kết hợp vỗ tay hoặc vận động minh họa.</p>
+                            <div className="chant-lines">
+                              {learning.chant.map((line, index) => <p key={index}>{line}</p>)}
+                            </div>
+                            <button className="primary-button" onClick={() => speakEnglish(learning.chant.join(" "))}><Volume2 size={17}/> Nghe cô đọc mẫu</button>
+                            <p className="parent-tip">Đây là lời vè nguyên bản dành cho hoạt động học. Nút nghe sử dụng giọng đọc tiếng Anh của trình duyệt, chưa phải bản thu âm có nhạc.</p>
                           </div>
-                          <button className="primary-button" onClick={() => speakEnglish(learning.chant.join(" "))}><Volume2 size={17}/> Nghe cô đọc mẫu</button>
-                          <p className="parent-tip">Đây là lời vè nguyên bản dành cho hoạt động học. Nút nghe sử dụng giọng đọc tiếng Anh của trình duyệt, chưa phải bản thu âm có nhạc.</p>
+                          <div className="song-links">
+                            <div className="song-links-heading">
+                              <div>
+                                <span className="eyebrow blue">VIDEO ÂM NHẠC THAM KHẢO</span>
+                                <h3>Bài hát gợi ý cho chủ đề</h3>
+                                <p>Nhấn mở video trên YouTube. Giáo viên hoặc phụ huynh nên xem trước và chọn đoạn ngắn phù hợp với bé.</p>
+                              </div>
+                              <span className="panel-bubble">🎧</span>
+                            </div>
+                            <div className="song-link-grid">
+                              {learning.songs.map((song) => (
+                                <article className="song-link-card" key={song.url}>
+                                  <div className="song-link-icon">🎶</div>
+                                  <div className="song-link-copy">
+                                    <strong>{song.title}</strong>
+                                    <span>{song.artist} · {song.language}</span>
+                                    <p>{song.note}</p>
+                                    <a href={song.url} target="_blank" rel="noreferrer">
+                                      Mở bài hát <ExternalLink size={14}/>
+                                    </a>
+                                  </div>
+                                </article>
+                              ))}
+                            </div>
+                            <p className="parent-tip">Video được liên kết từ kênh/trang bên ngoài; ứng dụng không tải lại hay sở hữu các bản nhạc. Khi mở YouTube, hãy có người lớn đồng hành, tắt tự động phát nếu cần và kiểm tra quảng cáo/nội dung gợi ý.</p>
+                          </div>
                         </div>
                       )}
 
