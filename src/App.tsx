@@ -491,6 +491,44 @@ export default function App() {
           <section className="content-section admin-page">
             <span className="eyebrow blue"><ShieldCheck size={14}/> KHU VỰC GIÁO VIÊN</span>
             <h2>Quản trị nội dung mẫu</h2>
+            <section className="asset-library-panel">
+              <div className="asset-library-heading">
+                <div>
+                  <span className="eyebrow blue">THƯ VIỆN HỌC LIỆU</span>
+                  <h3>Kho hình ảnh và âm thanh</h3>
+                  <p>Học liệu minh họa riêng cho 11 chủ đề của lớp 4 tuổi B2.</p>
+                </div>
+                <span className="count-pill">Bản 1</span>
+              </div>
+              <div className="asset-metrics">
+                <div className="asset-metric">
+                  <Illustration symbol="topic-1" className="asset-metric-image" label="Ảnh bìa chủ đề"/>
+                  <strong>11</strong><span>Ảnh bìa chủ đề</span>
+                </div>
+                <div className="asset-metric">
+                  <Illustration symbol="word-1-school" className="asset-metric-image" label="Thẻ từ vựng"/>
+                  <strong>55</strong><span>Hình từ vựng</span>
+                </div>
+                <div className="asset-metric">
+                  <span className="asset-audio-icon">🎧</span>
+                  <strong>88</strong><span>Kịch bản âm thanh</span>
+                </div>
+              </div>
+              <div className="asset-library-topic-grid">
+                {initialTopics.map((topic) => (
+                  <button className="asset-library-topic" key={topic.id} onClick={() => { setView("learn"); openTopic(topic); }}>
+                    <Illustration symbol={`topic-${topic.id}`} className="asset-library-topic-image" label={topic.title}/>
+                    <span><strong>{topic.title}</strong><small>{topicContent[topic.id]?.words.length ?? 0} hình từ vựng · {topicContent[topic.id]?.phrases.length ?? 0} câu mẫu</small></span>
+                    <ArrowRight size={15}/>
+                  </button>
+                ))}
+              </div>
+              <div className="asset-audio-status">
+                <Volume2 size={18}/>
+                <div><strong>Âm thanh phát âm</strong><p>Ứng dụng hiện dùng giọng đọc tiếng Anh có sẵn trên trình duyệt. Bộ danh mục đã chuẩn bị 55 từ và 33 câu; file MP3 thu âm riêng sẽ được bổ sung sau.</p></div>
+                <button className="secondary-button" onClick={() => speakEnglish("Hello, little friends! Welcome to English class.")}>Nghe thử</button>
+              </div>
+            </section>
             <div className="notice-box"><LockKeyhole size={19}/><p><strong>Đây chưa phải trang quản trị bảo mật.</strong> Phiên bản này lưu thay đổi chủ đề trên trình duyệt hiện tại, chưa đồng bộ giữa giáo viên và phụ huynh. Không nhập thông tin cá nhân của trẻ.</p></div>
             <form className="admin-form" onSubmit={addTopic}>
               <h3><Plus size={18}/> Thêm chủ đề</h3>
