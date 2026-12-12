@@ -27,7 +27,7 @@ export type QuizQuestion = {
   explanation: string;
 };
 
-export type SongResource = { title: string; artist: string; url: string; language: string; note: string; };
+export type SongResource = { title: string; artist: string; url: string; language: string; note: string; videoId?: string; };
 
 export type TopicLearningContent = {
   goal: string;
@@ -57,7 +57,7 @@ export const initialTopics: Topic[] = [
 
 export const topicContent: Record<number, TopicLearningContent> = {
   1: {
-    songs: [{"title":"Hello Hello! Can You Clap Your Hands?","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=fN1Cyr0ZK9M","language":"Tiếng Anh","note":"Chào hỏi cô và bạn; kết hợp vỗ tay, giậm chân và vận động."}],
+    songs: [{"title":"Hello Hello! Can You Clap Your Hands?","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=fN1Cyr0ZK9M","videoId":"fN1Cyr0ZK9M","language":"Tiếng Anh","note":"Bài hát chào hỏi; bé vỗ tay, giậm chân, vươn cao và nói hello."}],
     goal: "Bé nhận biết và nói được một số từ về trường lớp, cô giáo, bạn bè và đồ dùng học tập.",
     words: [
       { english: "School", vietnamese: "Trường học", emoji: "🏫", pronunciation: "/skuːl/" },
@@ -91,7 +91,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Look! This is a book. Can you say book?", vietnamese: "Nhìn này! Đây là quyển sách. Con nói book nhé?" }
   },
   2: {
-    songs: [{"title":"Head Shoulders Knees And Toes","artist":"Super Simple Songs – Noodle & Pals","url":"https://www.youtube.com/watch?v=RuqvGiZi0qg","language":"Tiếng Anh","note":"Nhận biết các bộ phận cơ thể; vừa nghe vừa làm động tác."}],
+    songs: [{"title":"Head Shoulders Knees And Toes","artist":"Super Simple Songs – Noodle & Pals","url":"https://www.youtube.com/watch?v=RuqvGiZi0qg","videoId":"RuqvGiZi0qg","language":"Tiếng Anh","note":"Bé nghe và làm động tác chỉ các bộ phận cơ thể."}],
     goal: "Bé nhận biết một số từ đơn giản về bản thân, bộ phận cơ thể và cảm xúc.",
     words: [
       { english: "Face", vietnamese: "Khuôn mặt", emoji: "😊", pronunciation: "/feɪs/" },
@@ -125,7 +125,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Touch your nose. Where is your nose?", vietnamese: "Chạm vào mũi nào. Mũi của con ở đâu?" }
   },
   3: {
-    songs: [{"title":"The Family Tree","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=ecm9HEFcfdQ","language":"Tiếng Anh","note":"Luyện từ chỉ người thân trong gia đình qua hình ảnh và giai điệu nhẹ nhàng."}],
+    songs: [{"title":"The Family Tree","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=ecm9HEFcfdQ","videoId":"ecm9HEFcfdQ","language":"Tiếng Anh","note":"Bài hát vui về gia đình, có mommy, daddy, grandma, grandpa và friend."}],
     goal: "Bé nhận biết và gọi tên một số thành viên gần gũi trong gia đình.",
     words: [
       { english: "Mother", vietnamese: "Mẹ", emoji: "👩", pronunciation: "/ˈmʌð.ər/" },
@@ -159,7 +159,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Who is this? This is my mother.", vietnamese: "Đây là ai? Đây là mẹ của con." }
   },
   4: {
-    songs: [{"title":"Jobs Song for Kids – Learn Jobs in English","artist":"Baby Erasmus","url":"https://www.youtube.com/watch?v=57d4PwLYB20","language":"Tiếng Anh","note":"Giới thiệu teacher, doctor, firefighter, police officer, chef và một số nghề quen thuộc."}],
+    songs: [{"title":"When I Grow Up","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=5rdlXji2jR0","videoId":"5rdlXji2jR0","language":"Tiếng Anh","note":"Bé làm quen câu hỏi lớn lên muốn làm nghề gì và một số nghề nghiệp."}],
     goal: "Bé nhận biết một số nghề nghiệp quen thuộc và công việc đơn giản của người làm nghề.",
     words: [
       { english: "Teacher", vietnamese: "Giáo viên", emoji: "👩‍🏫", pronunciation: "/ˈtiː.tʃər/" },
@@ -193,7 +193,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Who is he? He is a doctor.", vietnamese: "Chú ấy làm nghề gì? Chú ấy là bác sĩ." }
   },
   5: {
-    songs: [{"title":"Old MacDonald Had A Farm","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=_6HzoUcx3eo","language":"Tiếng Anh","note":"Nhận biết con vật và bắt chước tiếng kêu; phù hợp hoạt động vận động."}],
+    songs: [{"title":"I Love My Pet","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=l7QHIxqi6kM","videoId":"l7QHIxqi6kM","language":"Tiếng Anh","note":"Bài hát về chó, mèo, cá và chim; khuyến khích bé yêu thương vật nuôi."},{"title":"Old MacDonald Had A Farm","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=_6HzoUcx3eo","videoId":"_6HzoUcx3eo","language":"Tiếng Anh","note":"Bé nghe tên con vật và bắt chước tiếng kêu."}],
     goal: "Bé nhận biết tên một số con vật quen thuộc và bắt chước âm thanh, vận động của chúng.",
     words: [
       { english: "Cat", vietnamese: "Con mèo", emoji: "🐱", pronunciation: "/kæt/" },
@@ -227,7 +227,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "What animal is this? It is a dog.", vietnamese: "Đây là con vật gì? Đây là con chó." }
   },
   6: {
-    songs: [{"title":"I Love Eating Vegetables","artist":"Super Simple Songs – Bumble Nums","url":"https://www.youtube.com/watch?v=tjT_nFtKTas","language":"Tiếng Anh","note":"Làm quen tên một số loại rau; giáo viên có thể chọn đoạn ngắn phù hợp."}],
+    songs: [{"title":"I Love Eating Vegetables","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=pCrX5rR5GZo","videoId":"pCrX5rR5GZo","language":"Tiếng Anh","note":"Bài hát về rau củ, giúp bé nghe từ vựng thực vật và thực phẩm."}],
     goal: "Bé nhận biết một số loại cây, hoa, lá và quả quen thuộc.",
     words: [
       { english: "Tree", vietnamese: "Cây xanh", emoji: "🌳", pronunciation: "/triː/" },
@@ -261,7 +261,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "What color is the leaf? It is green.", vietnamese: "Chiếc lá màu gì? Lá có màu xanh." }
   },
   7: {
-    songs: [{"title":"The Wheels On The Bus","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=GzrjwOQpAl0","language":"Tiếng Anh","note":"Từ vựng xe buýt và các bộ phận; kết hợp động tác vòng quay, mở cửa, gạt mưa."}],
+    songs: [{"title":"The Wheels On The Bus","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=GzrjwOQpAl0","videoId":"GzrjwOQpAl0","language":"Tiếng Anh","note":"Bé hát và vận động theo bánh xe, cửa xe, cần gạt nước và còi xe buýt."}],
     goal: "Bé nhận biết một số phương tiện giao thông quen thuộc và từ chỉ hành động đi lại.",
     words: [
       { english: "Car", vietnamese: "Ô tô", emoji: "🚗", pronunciation: "/kɑːr/" },
@@ -295,7 +295,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "What is this? It is a bus.", vietnamese: "Đây là gì? Đây là xe buýt." }
   },
   8: {
-    songs: [{"title":"Tết Tết Tết / Let's Celebrate Tết","artist":"Xin Chào Việt Nam – Kids","url":"https://www.youtube.com/watch?v=xc38qe_AV_I","language":"Song ngữ Anh – Việt","note":"Bài hát vui nhộn về Tết, phù hợp vận động và tìm hiểu văn hóa Việt Nam."},{"title":"2026 Tet Anthem & Lunar New Year Bilingual Songs for Kids","artist":"Mommy & Me Vietnamese","url":"https://www.youtube.com/watch?v=0OSyXUzrMLA","language":"Song ngữ Anh – Việt","note":"Video tổng hợp nhiều tiết mục Tết; giáo viên chọn đoạn ngắn, xem trước nội dung."}],
+    songs: [{"title":"Tết Tết Tết đến rồi – Ngày Tết Quê Em (Tet in My Homeland)","artist":"Tiny Wrist & BSK – Nhạc thiếu nhi song ngữ","url":"https://www.youtube.com/watch?v=1SYOP9IhC_I","videoId":"1SYOP9IhC_I","language":"Song ngữ Anh – Việt","note":"Bài hát Tết song ngữ, phù hợp tìm hiểu hoa Tết, gia đình và không khí ngày xuân."}],
     goal: "Bé nhận biết một số hình ảnh, đồ vật và hoạt động quen thuộc trong ngày Tết Việt Nam.",
     words: [
       { english: "Peach blossom", vietnamese: "Hoa đào", emoji: "🌸", pronunciation: "/piːtʃ ˈblɑː.səm/" },
@@ -329,7 +329,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Happy New Year! This is a peach blossom.", vietnamese: "Chúc mừng năm mới! Đây là hoa đào." }
   },
   9: {
-    songs: [{"title":"How's The Weather?","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=KBL5aXSJTlE","language":"Tiếng Anh","note":"Luyện sunny, rainy, cloudy và câu hỏi How's the weather today?"}],
+    songs: [{"title":"How's The Weather?","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=KBL5aXSJTlE","videoId":"KBL5aXSJTlE","language":"Tiếng Anh","note":"Bé luyện sunny, rainy, cloudy và câu hỏi How's the weather today?"}],
     goal: "Bé nhận biết một số hiện tượng thời tiết quen thuộc và nói câu ngắn về thời tiết.",
     words: [
       { english: "Sunny", vietnamese: "Có nắng", emoji: "☀️", pronunciation: "/ˈsʌn.i/" },
@@ -363,7 +363,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "How is the weather today? It is sunny.", vietnamese: "Hôm nay thời tiết thế nào? Trời có nắng." }
   },
   10: {
-    songs: [{"title":"I Love Vietnam – bài hát về tình yêu quê hương","artist":"Tìm trên YouTube","url":"https://www.youtube.com/results?search_query=I+Love+Vietnam+Tien+Nguyen+ca+khuc+thieu+nhi","language":"Tiếng Việt","note":"Hoạt động giáo dục tình cảm quê hương; không phải bài luyện nghe tiếng Anh."},{"title":"Ai yêu Bác Hồ Chí Minh hơn thiếu niên nhi đồng","artist":"Phong Nhã – tìm bản phù hợp trên YouTube","url":"https://www.youtube.com/results?search_query=Ai+yeu+Bac+Ho+Chi+Minh+hon+thieu+nien+nhi+dong+Phong+Nha","language":"Tiếng Việt","note":"Bài hát văn hóa về Bác Hồ; giáo viên chọn bản biểu diễn phù hợp lứa tuổi và xem trước."}],
+    songs: [{"title":"Ai yêu Bác Hồ Chí Minh hơn thiếu niên nhi đồng","artist":"Phong Nhã – tư liệu giới thiệu của Thông tấn xã Việt Nam","url":"https://nvsk.vnanet.vn/print/video-10-ca-khuc-hay-nhat-ve-chu-tich-ho-chi-minh-lam-lay-dong-nguoi-nghe-113037.vna","language":"Tiếng Việt","note":"Bài hát giáo dục tình cảm kính yêu Bác Hồ; giáo viên/phụ huynh mở trang nguồn và chọn bản phù hợp."},{"title":"I Love Vietnam – bài hát thiếu nhi","artist":"Tìm video phù hợp trên YouTube","url":"https://www.youtube.com/results?search_query=I+Love+Vietnam+children+song+Vietnam","language":"Tiếng Anh / Tiếng Việt","note":"Liên kết tìm kiếm để giáo viên chọn video phù hợp về tình yêu quê hương, đất nước."}],
     goal: "Bé làm quen với tên đất nước Việt Nam, lá cờ, quê hương và hình ảnh Bác Hồ qua nội dung phù hợp lứa tuổi.",
     words: [
       { english: "Vietnam", vietnamese: "Việt Nam", emoji: "🇻🇳", pronunciation: "/ˌvjetˈnɑːm/" },
@@ -397,7 +397,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "What country is this? This is Vietnam.", vietnamese: "Đây là đất nước nào? Đây là Việt Nam." }
   },
   11: {
-    songs: [{"title":"The First Day Of School Song","artist":"Finny the Shark – Super Simple","url":"https://www.youtube.com/watch?v=zC3SY9L9dus","language":"Tiếng Anh","note":"Giới thiệu classroom, teacher, students, books và school supplies; phù hợp làm quen trường tiểu học."}],
+    songs: [{"title":"The First Day Of School Song","artist":"Finny the Shark – Super Simple Songs","url":"https://www.youtube.com/watch?v=zC3SY9L9dus","videoId":"zC3SY9L9dus","language":"Tiếng Anh","note":"Bé làm quen trường học, cô giáo, học sinh, sách và đồ dùng học tập."}],
     goal: "Bé làm quen với một số hình ảnh, đồ dùng và hoạt động ở trường tiểu học để chuẩn bị tâm thế vào lớp Một.",
     words: [
       { english: "Primary school", vietnamese: "Trường tiểu học", emoji: "🏫", pronunciation: "/ˈpraɪ.mer.i skuːl/" },
