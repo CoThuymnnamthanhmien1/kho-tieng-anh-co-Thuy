@@ -1,6 +1,6 @@
 {
   "app": "LÀM QUEN TIẾNG ANH CÙNG CÔ VÀ TRÒ – LỚP 4 TUỔI B2",
-  "voiceProfile": "English (US), warm and clear, preschool pace",
+  "voiceProfile": "Synthetic English (US) eSpeak NG female variant, slower preschool pace; not a human studio recording",
   "format": "mp3",
   "topics": [
     {
@@ -532,5 +532,5 @@
       ]
     }
   ],
-  "note": "Audio paths are reserved for future uploaded MP3 files. Until a file exists, the app uses browser SpeechSynthesis as a fallback."
+  "note": "All 55 vocabulary and 33 phrase MP3 files are generated during each GitHub Pages build by scripts/generate_audio.py. The app uses browser SpeechSynthesis only as a fallback if an MP3 cannot be loaded."
 }
