@@ -1,10 +1,8 @@
 # Original song library – Team cô Thúy
 
-This folder is reserved for 11 original preschool songs. Each topic has an English title, bilingual lyrics and movement suggestions in `src/data.ts`.
+This folder contains the local MP3 destination for 11 original preschool songs. Each topic has English lyrics, Vietnamese translations and movement suggestions in `src/data.ts`.
 
 ## Required MP3 filenames
-
-The published app expects one MP3 per topic:
 
 1. `song-01-hello-my-school.mp3`
 2. `song-02-this-is-me.mp3`
@@ -18,24 +16,20 @@ The published app expects one MP3 per topic:
 10. `song-10-i-love-vietnam.mp3`
 11. `song-11-primary-school.mp3`
 
+## Generated audio pack
+
+The first independent audio pack has been generated locally and packaged as `Team_Co_Thuy_11_Bai_Hat_MP3.zip`. It contains 11 MP3 tracks, each about 59–72 seconds.
+
+Voice and production disclosure:
+- Offline eSpeak English (US) female-style voice variant, delivered rhythmically in a sing-song/chant style.
+- Original synthesized accompaniment made for this pack (ukulele-like plucks, piano-like chords, bells, bass and light percussion).
+- This is synthetic speech shaped rhythmically over music, not a professional human singing performance.
+- The lyrics follow the English lines in the app; the final four lines are repeated once as a chorus reprise.
+
 ## Upload workflow
 
-After the 11 songs have been generated and exported as MP3, place all 11 files at the root of a ZIP archive named:
+Upload the ZIP named `Team_Co_Thuy_11_Bai_Hat_MP3.zip` to `assets-upload/` in the GitHub repository. GitHub Actions automatically extracts the 11 MP3s into this folder, validates that exactly one MP3 exists for each topic, builds the app and publishes the updated website.
 
-`Team_Co_Thuy_11_Bai_Hat_MP3.zip`
+## Rights and privacy
 
-Upload that ZIP to `assets-upload/` in the GitHub repository. GitHub Actions automatically extracts the songs to this folder, validates that exactly one MP3 exists for each topic, builds the app and publishes the updated website.
-
-## Music direction
-
-- Original children's music; do not imitate a named artist or existing song.
-- One friendly female English (US) lead vocal.
-- Clear diction, gentle and cheerful delivery.
-- Preschool-friendly melody, moderate tempo, simple repetitive chorus.
-- Short duration, around 60–90 seconds per song.
-- Light, bright accompaniment; avoid loud percussion or dense arrangements.
-- The lyrics are original and bilingual translations are provided in the app.
-
-## Current state
-
-Lyrics, Vietnamese translations and movement guides are integrated into the app. The 11 sung MP3 tracks are not yet present. Until the MP3 ZIP is uploaded, the app displays the lyrics and provides browser text-to-speech as a pronunciation aid, not as a sung recording.
+The lyrics and backing arrangement were created for this app. Do not add copyrighted third-party songs without permission. Do not include children's names, voices or personal information in the audio assets.
