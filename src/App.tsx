@@ -1,19 +1,19 @@
 import { useMemo, useState } from "react";
 import {
-  ArrowLeft, ArrowRight, BookOpen, CheckCircle2, ChevronRight,
-  GraduationCap, Headphones, Heart, Home, Lightbulb, LockKeyhole,
-  Pencil, Plus, RotateCcw, Save, ShieldCheck, Sparkles, Star,
-  Trash2, Users, Volume2, X
+  ArrowLeft, ArrowRight, BookOpen, CheckCircle2, GraduationCap,
+  Heart, Headphones, LockKeyhole, Pencil, Plus, RotateCcw, Save,
+  ShieldCheck, Sparkles, Star, Trash2, Volume2, Users, Music,
+  Target, Gamepad2, Lightbulb, Home
 } from "lucide-react";
-import { initialTopics, schoolQuiz, schoolWords, type Topic } from "./data";
+import { initialTopics, topicContent, type Topic, type QuizQuestion } from "./data";
 
 type View = "learn" | "parents" | "admin";
 type Section = "Từ vựng" | "Nghe và nói" | "Bài hát" | "Trò chơi" | "Bài tập" | "Góc phụ huynh";
 
 const sections: { name: Section; icon: string; description: string }[] = [
   { name: "Từ vựng", icon: "📚", description: "Học từ mới qua hình ảnh" },
-  { name: "Nghe và nói", icon: "🎧", description: "Nghe và nhắc lại" },
-  { name: "Bài hát", icon: "🎵", description: "Học qua âm nhạc" },
+  { name: "Nghe và nói", icon: "🎧", description: "Nghe câu mẫu và luyện nói" },
+  { name: "Bài hát", icon: "🎵", description: "Đọc vè tiếng Anh vui nhộn" },
   { name: "Trò chơi", icon: "🎮", description: "Chơi và khám phá" },
   { name: "Bài tập", icon: "✏️", description: "Luyện tập nhẹ nhàng" },
   { name: "Góc phụ huynh", icon: "👨‍👩‍👧", description: "Bố mẹ cùng học với bé" }
@@ -39,8 +39,94 @@ function speakEnglish(text: string): void {
   speech.cancel();
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = "en-US";
-  utterance.rate = 0.82;
+  utterance.rate = 0.78;
   speech.speak(utterance);
+}
+
+function QuizActivity({
+  title,
+  intro,
+  questions,
+  onSpeak
+}: {
+  title: string;
+  intro: string;
+  questions: QuizQuestion[];
+  onSpeak: (text: string) => void;
+}) {
+  const [answers, setAnswers] = useState<Record<number, string>>({});
+  const [checked, setChecked] = useState(false);
+  const [finished, setFinished] = useState(false);
+  const score = questions.reduce(
+    (total, question, index) => total + (answers[index] === question.answer ? 1 : 0),
+    0
+  );
+
+  function reset() {
+    setAnswers({});
+    setChecked(false);
+    setFinished(false);
+  }
+
+  return (
+    <div className="quiz-card">
+      <div className="panel-heading">
+        <div><h3>{title}</h3><p>{intro}</p></div>
+        <span className="count-pill">{questions.length} câu</span>
+      </div>
+      {!finished ? (
+        <>
+          {questions.map((question, index) => (
+            <div className="quiz-question" key={index}>
+              <div className="question-title">
+                <span className="question-emoji">{question.emoji}</span>
+                <div>
+                  <strong>Câu {index + 1}. {question.question}</strong>
+                  <small>{question.vietnamese}</small>
+                </div>
+                <button className="icon-button question-sound" aria-label="Nghe câu hỏi" onClick={() => onSpeak(question.question)}>
+                  <Volume2 size={16}/>
+                </button>
+              </div>
+              <div className="answer-options">
+                {question.options.map((option) => (
+                  <button
+                    key={option}
+                    disabled={checked}
+                    className={answers[index] === option ? "answer-option chosen" : "answer-option"}
+                    onClick={() => setAnswers((current) => ({ ...current, [index]: option }))}
+                  >
+                    {option}
+                  </button>
+                ))}
+              </div>
+              {checked && (
+                <p className={answers[index] === question.answer ? "answer-feedback correct" : "answer-feedback"}>
+                  {answers[index] === question.answer ? "🎉 Chính xác! " : "💛 Mình cùng nhớ lại nhé! "}
+                  {question.explanation}
+                </p>
+              )}
+            </div>
+          ))}
+          {!checked ? (
+            <button className="primary-button full-button" disabled={Object.keys(answers).length !== questions.length} onClick={() => setChecked(true)}>
+              <CheckCircle2 size={17}/> Kiểm tra đáp án
+            </button>
+          ) : (
+            <button className="primary-button full-button" onClick={() => setFinished(true)}>Xem kết quả</button>
+          )}
+        </>
+      ) : (
+        <div className="quiz-result">
+          <span className="large-emoji">🏆</span>
+          <h3>Bé hoàn thành rồi!</h3>
+          <strong>{score}/{questions.length} câu đúng</strong>
+          <p>{score === questions.length ? "Tuyệt vời! Bé đã trả lời đúng tất cả." : "Cô khen bé đã cố gắng. Mình có thể chơi lại nhé!"}</p>
+          <button className="secondary-button" onClick={reset}><RotateCcw size={16}/> Chơi lại</button>
+        </div>
+      )}
+    </div>
+  );
 }
 
 export default function App() {
@@ -53,19 +139,12 @@ export default function App() {
   const [editingId, setEditingId] = useState<number | null>(null);
   const [editingTitle, setEditingTitle] = useState("");
   const [notice, setNotice] = useState("");
-  const [answers, setAnswers] = useState<Record<number, string>>({});
-  const [checked, setChecked] = useState(false);
-  const [finished, setFinished] = useState(false);
 
   const selectedTopic = useMemo(
     () => topics.find((topic) => topic.id === selectedId) ?? null,
     [topics, selectedId]
   );
-
-  const score = schoolQuiz.reduce(
-    (total, question, index) => total + (answers[index] === question.answer ? 1 : 0),
-    0
-  );
+  const learning = selectedTopic ? topicContent[selectedTopic.id] : undefined;
 
   function saveTopics(next: Topic[]) {
     setTopics(next);
@@ -80,13 +159,6 @@ export default function App() {
   function openTopic(topic: Topic) {
     setSelectedId(topic.id);
     setSection("Từ vựng");
-    resetQuiz();
-  }
-
-  function resetQuiz() {
-    setAnswers({});
-    setChecked(false);
-    setFinished(false);
   }
 
   function addTopic(event: React.FormEvent<HTMLFormElement>) {
@@ -96,14 +168,13 @@ export default function App() {
       return;
     }
     const nextId = Math.max(0, ...topics.map((topic) => topic.id)) + 1;
-    const next = [...topics, {
+    saveTopics([...topics, {
       id: nextId,
       title: newTitle.trim(),
       english: newEnglish.trim() || "New Topic",
       emoji: "📘",
       description: "Chủ đề mới – giáo viên bổ sung nội dung bài học."
-    }];
-    saveTopics(next);
+    }]);
     setNewTitle("");
     setNewEnglish("");
   }
@@ -123,11 +194,6 @@ export default function App() {
     if (selectedId === id) setSelectedId(null);
   }
 
-  function chooseAnswer(index: number, answer: string) {
-    if (checked) return;
-    setAnswers((current) => ({ ...current, [index]: answer }));
-  }
-
   return (
     <div className="app-shell">
       <header className="topbar">
@@ -138,13 +204,13 @@ export default function App() {
             <small>CÙNG CÔ VÀ TRÒ · TEAM CÔ THÚY</small>
           </span>
         </a>
-        <span className="school-chip"><GraduationCap size={16} /> MN NAM THANH MIỆN 1</span>
+        <span className="school-chip"><GraduationCap size={16}/> MN NAM THANH MIỆN 1</span>
       </header>
 
       <main>
         <section className="hero">
           <div className="hero-copy">
-            <span className="eyebrow"><Sparkles size={15} /> HỌC VUI MỖI NGÀY</span>
+            <span className="eyebrow"><Sparkles size={15}/> HỌC VUI MỖI NGÀY</span>
             <h1>Hello, little friends!</h1>
             <p>Cùng cô và bố mẹ khám phá thế giới tiếng Anh qua hình ảnh, âm thanh và trò chơi nhé!</p>
             <div className="hero-tags">
@@ -154,24 +220,22 @@ export default function App() {
             </div>
           </div>
           <div className="hero-art" aria-hidden="true">
-            <div className="sun">☀️</div>
-            <div className="rainbow">🌈</div>
+            <div className="sun">☀️</div><div className="rainbow">🌈</div>
             <div className="school-emoji">🏫</div>
-            <div className="cloud cloud-one">☁️</div>
-            <div className="cloud cloud-two">☁️</div>
+            <div className="cloud cloud-one">☁️</div><div className="cloud cloud-two">☁️</div>
             <div className="hero-star">⭐</div>
           </div>
         </section>
 
         <nav className="main-nav" aria-label="Điều hướng chính">
           <button className={view === "learn" ? "nav-button active" : "nav-button"} onClick={() => { setView("learn"); setNotice(""); }}>
-            <BookOpen size={18} /> Bé học
+            <BookOpen size={18}/> Bé học
           </button>
           <button className={view === "parents" ? "nav-button active" : "nav-button"} onClick={() => { setView("parents"); setNotice(""); }}>
-            <Heart size={18} /> Phụ huynh
+            <Heart size={18}/> Phụ huynh
           </button>
           <button className={view === "admin" ? "nav-button active" : "nav-button"} onClick={() => { setView("admin"); setNotice(""); }}>
-            <ShieldCheck size={18} /> Quản trị mẫu
+            <ShieldCheck size={18}/> Quản trị mẫu
           </button>
         </nav>
 
@@ -181,7 +245,7 @@ export default function App() {
               <>
                 <div className="section-heading">
                   <div>
-                    <span className="eyebrow blue"><Star size={14} /> CÙNG BÉ KHÁM PHÁ</span>
+                    <span className="eyebrow blue"><Star size={14}/> CÙNG BÉ KHÁM PHÁ</span>
                     <h2>11 chủ đề học tập</h2>
                     <p>Chọn một chủ đề để bắt đầu hành trình tiếng Anh.</p>
                   </div>
@@ -197,14 +261,14 @@ export default function App() {
                       <strong>{topic.title}</strong>
                       <span className="topic-english">{topic.english}</span>
                       <span className="topic-description">{topic.description}</span>
-                      <span className="topic-link">Khám phá <ArrowRight size={15} /></span>
+                      <span className="topic-link">Khám phá <ArrowRight size={15}/></span>
                     </button>
                   ))}
                 </div>
               </>
             ) : (
               <div className="topic-detail">
-                <button className="back-link" onClick={() => setSelectedId(null)}><ArrowLeft size={17} /> Tất cả chủ đề</button>
+                <button className="back-link" onClick={() => setSelectedId(null)}><ArrowLeft size={17}/> Tất cả chủ đề</button>
                 <div className="detail-heading">
                   <div className="detail-emoji">{selectedTopic.emoji}</div>
                   <div>
@@ -213,107 +277,120 @@ export default function App() {
                     <p>{selectedTopic.english} · {selectedTopic.description}</p>
                   </div>
                 </div>
+
+                {learning && (
+                  <div className="goal-strip">
+                    <Target size={19}/>
+                    <div><strong>Mục tiêu bé cần đạt</strong><p>{learning.goal}</p></div>
+                  </div>
+                )}
+
                 <div className="activity-tabs">
                   {sections.map((item) => (
-                    <button key={item.name} className={section === item.name ? "activity-tab selected" : "activity-tab"} onClick={() => { setSection(item.name); resetQuiz(); }}>
+                    <button key={item.name} className={section === item.name ? "activity-tab selected" : "activity-tab"} onClick={() => setSection(item.name)}>
                       <span>{item.icon}</span>{item.name}
                     </button>
                   ))}
                 </div>
+
                 <div className="activity-panel">
-                  {selectedTopic.id === 1 && section === "Từ vựng" && (
+                  {!learning ? (
+                    <div className="empty-learning">
+                      <span className="large-emoji">📘</span>
+                      <h3>Chủ đề mới đang chờ biên soạn</h3>
+                      <p>Giáo viên có thể bổ sung học liệu cho chủ đề mới trong phiên bản quản trị tiếp theo.</p>
+                    </div>
+                  ) : (
                     <>
-                      <div className="panel-heading"><div><h3>Let's learn!</h3><p>Bé nghe từ tiếng Anh và quan sát hình minh họa.</p></div><span className="panel-bubble">📚</span></div>
-                      <div className="word-grid">
-                        {schoolWords.map((word) => (
-                          <article className="word-card" key={word.english}>
-                            <span className="word-emoji">{word.emoji}</span>
-                            <strong>{word.english}</strong>
-                            <span>{word.vietnamese}</span>
-                            <small>{word.pronunciation}</small>
-                            <button className="sound-button" onClick={() => speakEnglish(word.english)}><Volume2 size={16} /> Nghe phát âm</button>
-                          </article>
-                        ))}
-                      </div>
-                    </>
-                  )}
-
-                  {selectedTopic.id === 1 && section === "Nghe và nói" && (
-                    <div className="learning-card">
-                      <span className="large-emoji">🗣️</span>
-                      <h3>Listen and repeat!</h3>
-                      <p className="english-phrase">Hello, teacher!</p>
-                      <p>Xin chào cô giáo!</p>
-                      <button className="primary-button" onClick={() => speakEnglish("Hello, teacher!") }><Volume2 size={18} /> Nghe câu mẫu</button>
-                      <p className="parent-tip">Bố mẹ đọc mẫu chậm, khuyến khích bé nhắc lại; không yêu cầu bé phát âm hoàn hảo ngay lần đầu.</p>
-                    </div>
-                  )}
-
-                  {selectedTopic.id === 1 && section === "Bài hát" && (
-                    <div className="learning-card">
-                      <span className="large-emoji">🎵</span>
-                      <h3>Let's sing!</h3>
-                      <p>Bố mẹ và cô có thể chọn bài hát chào hỏi tiếng Anh phù hợp độ tuổi, có bản quyền hoặc được phép sử dụng.</p>
-                      <p className="parent-tip">Phiên bản đầu chưa tích hợp kho nhạc. Giáo viên có thể bổ sung đường dẫn hoặc tệp âm thanh được phép sử dụng ở giai đoạn quản trị học liệu.</p>
-                    </div>
-                  )}
-
-                  {selectedTopic.id === 1 && (section === "Trò chơi" || section === "Bài tập") && (
-                    <div className="quiz-card">
-                      <div className="panel-heading"><div><h3>{section === "Trò chơi" ? "🎮 Bé chọn hình đúng" : "✏️ Bé luyện tập"}</h3><p>Chọn đáp án tiếng Anh đúng với hình minh họa.</p></div><span className="count-pill">3 câu</span></div>
-                      {!finished ? (
+                      {section === "Từ vựng" && (
                         <>
-                          {schoolQuiz.map((question, index) => (
-                            <div className="quiz-question" key={index}>
-                              <div className="question-title"><span className="question-emoji">{question.emoji}</span><div><strong>Câu {index + 1}. {question.question}</strong><small>{question.vietnamese}</small></div></div>
-                              <div className="answer-options">
-                                {question.options.map((option) => (
-                                  <button key={option} disabled={checked} className={answers[index] === option ? "answer-option chosen" : "answer-option"} onClick={() => chooseAnswer(index, option)}>{option}</button>
-                                ))}
-                              </div>
-                              {checked && <p className={answers[index] === question.answer ? "answer-feedback correct" : "answer-feedback"}>{answers[index] === question.answer ? "🎉 Chính xác! " : "💛 Mình cùng thử lại nhé! "}{question.explanation}</p>}
-                            </div>
-                          ))}
-                          {!checked ? (
-                            <button className="primary-button full-button" disabled={Object.keys(answers).length !== schoolQuiz.length} onClick={() => setChecked(true)}>Kiểm tra kết quả</button>
-                          ) : (
-                            <button className="primary-button full-button" onClick={() => setFinished(true)}>Xem kết quả</button>
-                          )}
+                          <div className="panel-heading">
+                            <div><h3>Let's learn!</h3><p>Bé quan sát hình, nghe từ và nhắc lại theo khả năng.</p></div>
+                            <span className="panel-bubble">📚</span>
+                          </div>
+                          <div className="word-grid">
+                            {learning.words.map((word) => (
+                              <article className="word-card" key={word.english}>
+                                <span className="word-emoji">{word.emoji}</span>
+                                <strong>{word.english}</strong>
+                                <span>{word.vietnamese}</span>
+                                <small>{word.pronunciation}</small>
+                                <button className="sound-button" onClick={() => speakEnglish(word.english)}><Volume2 size={16}/> Nghe phát âm</button>
+                              </article>
+                            ))}
+                          </div>
                         </>
-                      ) : (
-                        <div className="quiz-result">
-                          <span className="large-emoji">🏆</span>
-                          <h3>Bé hoàn thành rồi!</h3>
-                          <strong>{score}/{schoolQuiz.length} câu đúng</strong>
-                          <p>Cô khen bé đã cố gắng học tập!</p>
-                          <button className="secondary-button" onClick={resetQuiz}><RotateCcw size={16} /> Chơi lại</button>
+                      )}
+
+                      {section === "Nghe và nói" && (
+                        <>
+                          <div className="panel-heading">
+                            <div><h3>Listen & speak!</h3><p>Nghe câu mẫu ngắn, hiểu nghĩa rồi cùng bé luyện nói.</p></div>
+                            <span className="panel-bubble">🎧</span>
+                          </div>
+                          <div className="phrase-grid">
+                            {learning.phrases.map((phrase, index) => (
+                              <article className="phrase-card" key={phrase.english}>
+                                <span className="phrase-number">CÂU {index + 1}</span>
+                                <strong>{phrase.english}</strong>
+                                <span>{phrase.vietnamese}</span>
+                                <button className="sound-button" onClick={() => speakEnglish(phrase.english)}><Volume2 size={16}/> Nghe câu mẫu</button>
+                              </article>
+                            ))}
+                          </div>
+                          <div className="parent-tip"><strong>Mẹo luyện nói:</strong> Người lớn đọc mẫu chậm, rõ; mời bé nhắc lại khi bé sẵn sàng. Không yêu cầu bé phát âm hoàn hảo.</div>
+                        </>
+                      )}
+
+                      {section === "Bài hát" && (
+                        <div className="chant-card">
+                          <span className="large-emoji">🎵</span>
+                          <span className="eyebrow blue">VÈ TIẾNG ANH TỰ BIÊN SOẠN</span>
+                          <h3>Let's sing and move!</h3>
+                          <p className="chant-note">Cô đọc theo nhịp vui tươi, kết hợp vỗ tay hoặc vận động minh họa.</p>
+                          <div className="chant-lines">
+                            {learning.chant.map((line, index) => <p key={index}>{line}</p>)}
+                          </div>
+                          <button className="primary-button" onClick={() => speakEnglish(learning.chant.join(" "))}><Volume2 size={17}/> Nghe cô đọc mẫu</button>
+                          <p className="parent-tip">Đây là lời vè nguyên bản dành cho hoạt động học. Nút nghe sử dụng giọng đọc tiếng Anh của trình duyệt, chưa phải bản thu âm có nhạc.</p>
                         </div>
                       )}
-                    </div>
-                  )}
 
-                  {selectedTopic.id === 1 && section === "Góc phụ huynh" && (
-                    <div className="learning-card parent-guide">
-                      <span className="large-emoji">👨‍👩‍👧</span>
-                      <h3>Bố mẹ cùng bé học 5–7 phút</h3>
-                      <ol>
-                        <li>Chỉ vào hình trường học và đọc từ “School”.</li>
-                        <li>Nhấn nút nghe phát âm để bé nghe mẫu.</li>
-                        <li>Khuyến khích bé nhắc lại theo khả năng.</li>
-                        <li>Tìm một quyển sách hoặc chiếc cặp thật trong nhà.</li>
-                        <li>Khen ngợi nỗ lực của bé, không gây áp lực.</li>
-                      </ol>
-                      <div className="parent-tip"><strong>Lời thoại gợi ý:</strong> “Look! This is a book. Can you say book?” – Nhìn này, đây là quyển sách. Con nói book nhé!</div>
-                    </div>
-                  )}
+                      {section === "Trò chơi" && (
+                        <QuizActivity
+                          title="🎮 Bé chọn đáp án thật nhanh"
+                          intro="Quan sát hình, nghe câu hỏi và chọn từ tiếng Anh phù hợp."
+                          questions={learning.game}
+                          onSpeak={speakEnglish}
+                        />
+                      )}
 
-                  {selectedTopic.id !== 1 && (
-                    <div className="empty-learning">
-                      <span className="large-emoji">{sections.find((item) => item.name === section)?.icon ?? "📘"}</span>
-                      <h3>Nội dung đang được biên soạn</h3>
-                      <p>Giáo viên sẽ bổ sung từ vựng, âm thanh, trò chơi và bài tập phù hợp với chủ đề này.</p>
-                      <span className="status-note">Chủ đề đã có trong danh sách chương trình.</span>
-                    </div>
+                      {section === "Bài tập" && (
+                        <QuizActivity
+                          title="✏️ Bé cùng ôn tập"
+                          intro="Bé chọn đáp án phù hợp. Bố mẹ có thể đọc câu hỏi tiếng Anh và giải thích bằng tiếng Việt."
+                          questions={learning.practice}
+                          onSpeak={speakEnglish}
+                        />
+                      )}
+
+                      {section === "Góc phụ huynh" && (
+                        <div className="learning-card parent-guide">
+                          <span className="large-emoji">👨‍👩‍👧</span>
+                          <h3>Bố mẹ cùng bé học 5–7 phút</h3>
+                          <p>Không cần giỏi tiếng Anh. Bố mẹ chỉ cần nghe mẫu cùng bé, chỉ vào hình và khuyến khích bé trả lời.</p>
+                          <ol>
+                            {learning.parentSteps.map((step, index) => <li key={index}>{step}</li>)}
+                          </ol>
+                          <div className="parent-tip">
+                            <strong>Lời thoại gợi ý:</strong><br/>
+                            {learning.parentPrompt.english}<br/>
+                            <span>{learning.parentPrompt.vietnamese}</span>
+                          </div>
+                          <button className="primary-button" onClick={() => speakEnglish(learning.parentPrompt.english)}><Volume2 size={17}/> Nghe lời thoại mẫu</button>
+                        </div>
+                      )}
+                    </>
                   )}
                 </div>
               </div>
@@ -323,7 +400,7 @@ export default function App() {
 
         {view === "parents" && (
           <section className="content-section parent-page">
-            <span className="eyebrow blue"><Heart size={14} /> GIA ĐÌNH CÙNG HỌC</span>
+            <span className="eyebrow blue"><Heart size={14}/> GIA ĐÌNH CÙNG HỌC</span>
             <h2>Góc phụ huynh</h2>
             <p className="section-intro">Bố mẹ không cần giỏi tiếng Anh. Chỉ cần dành một chút thời gian vui vẻ cùng con mỗi ngày.</p>
             <div className="parent-grid">
@@ -332,26 +409,32 @@ export default function App() {
               <article className="info-card"><span>🎲</span><h3>Học qua đồ vật thật</h3><p>Dùng đồ vật quen thuộc trong nhà để bé nhận biết và gọi tên.</p></article>
               <article className="info-card"><span>💛</span><h3>Động viên nhẹ nhàng</h3><p>Khen sự cố gắng, không so sánh bé với bạn khác và không ép học thuộc.</p></article>
             </div>
-            <div className="learning-card">
-              <h3>Mẫu hội thoại cùng bé</h3>
-              <p><strong>Parent:</strong> What is this? – Đây là gì?</p>
-              <p><strong>Child:</strong> A book! – Quyển sách ạ!</p>
-              <p><strong>Parent:</strong> Very good! – Giỏi quá!</p>
-              <button className="primary-button" onClick={() => speakEnglish("What is this? A book! Very good!") }><Volume2 size={17} /> Nghe câu mẫu</button>
+            <div className="parent-topic-list">
+              <h3>Gợi ý đồng hành theo 11 chủ đề</h3>
+              {initialTopics.map((topic) => {
+                const content = topicContent[topic.id];
+                return (
+                  <article className="parent-topic-card" key={topic.id}>
+                    <span className="topic-emoji">{topic.emoji}</span>
+                    <div><strong>{topic.title}</strong><p>{content.parentSteps[0]}</p></div>
+                    <button className="icon-button" aria-label="Nghe câu mẫu" onClick={() => speakEnglish(content.parentPrompt.english)}><Volume2 size={16}/></button>
+                  </article>
+                );
+              })}
             </div>
           </section>
         )}
 
         {view === "admin" && (
           <section className="content-section admin-page">
-            <span className="eyebrow blue"><ShieldCheck size={14} /> KHU VỰC GIÁO VIÊN</span>
+            <span className="eyebrow blue"><ShieldCheck size={14}/> KHU VỰC GIÁO VIÊN</span>
             <h2>Quản trị nội dung mẫu</h2>
-            <div className="notice-box"><LockKeyhole size={19} /><p><strong>Chưa phải trang quản trị bảo mật.</strong> Đây là bản thử nghiệm frontend. Thay đổi chỉ lưu trên trình duyệt hiện tại, chưa đồng bộ cho phụ huynh hoặc thiết bị khác. Không nhập thông tin cá nhân của trẻ.</p></div>
+            <div className="notice-box"><LockKeyhole size={19}/><p><strong>Đây chưa phải trang quản trị bảo mật.</strong> Phiên bản này lưu thay đổi chủ đề trên trình duyệt hiện tại, chưa đồng bộ giữa giáo viên và phụ huynh. Không nhập thông tin cá nhân của trẻ.</p></div>
             <form className="admin-form" onSubmit={addTopic}>
-              <h3><Plus size={18} /> Thêm chủ đề</h3>
-              <label>Tên chủ đề tiếng Việt<input value={newTitle} onChange={(event) => setNewTitle(event.target.value)} placeholder="Ví dụ: Đồ chơi của bé" /></label>
-              <label>Tên chủ đề tiếng Anh<input value={newEnglish} onChange={(event) => setNewEnglish(event.target.value)} placeholder="Ví dụ: My Toys" /></label>
-              <button className="primary-button" type="submit"><Save size={17} /> Lưu bản nháp trên thiết bị</button>
+              <h3><Plus size={18}/> Thêm chủ đề</h3>
+              <label>Tên chủ đề tiếng Việt<input value={newTitle} onChange={(event) => setNewTitle(event.target.value)} placeholder="Ví dụ: Đồ chơi của bé"/></label>
+              <label>Tên chủ đề tiếng Anh<input value={newEnglish} onChange={(event) => setNewEnglish(event.target.value)} placeholder="Ví dụ: My Toys"/></label>
+              <button className="primary-button" type="submit"><Save size={17}/> Lưu bản nháp trên thiết bị</button>
             </form>
             <div className="admin-list">
               <h3>Danh sách chủ đề ({topics.length})</h3>
@@ -359,7 +442,7 @@ export default function App() {
                 <div className="admin-row" key={topic.id}>
                   <span className="admin-topic-emoji">{topic.emoji}</span>
                   {editingId === topic.id ? (
-                    <input className="edit-input" value={editingTitle} onChange={(event) => setEditingTitle(event.target.value)} aria-label="Tên chủ đề mới" />
+                    <input className="edit-input" value={editingTitle} onChange={(event) => setEditingTitle(event.target.value)} aria-label="Tên chủ đề mới"/>
                   ) : (
                     <span className="admin-topic-name">{topic.title}</span>
                   )}
@@ -373,7 +456,7 @@ export default function App() {
               ))}
             </div>
             {notice && <p className="inline-notice"><CheckCircle2 size={16}/>{notice}</p>}
-            <button className="secondary-button" onClick={() => { saveTopics(initialTopics); setEditingId(null); setNotice("Đã khôi phục danh sách 11 chủ đề mẫu trên thiết bị."); }}><RotateCcw size={16}/> Khôi phục 11 chủ đề ban đầu</button>
+            <button className="secondary-button" onClick={() => { saveTopics(initialTopics); setEditingId(null); setNotice("Đã khôi phục danh sách 11 chủ đề ban đầu trên thiết bị."); }}><RotateCcw size={16}/> Khôi phục 11 chủ đề ban đầu</button>
           </section>
         )}
       </main>
