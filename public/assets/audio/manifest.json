@@ -1,0 +1,536 @@
+{
+  "app": "LÀM QUEN TIẾNG ANH CÙNG CÔ VÀ TRÒ – LỚP 4 TUỔI B2",
+  "voiceProfile": "English (US), warm and clear, preschool pace",
+  "format": "mp3",
+  "topics": [
+    {
+      "id": 1,
+      "title": "Trường mầm non",
+      "words": [
+        {
+          "text": "School",
+          "translation": "Trường học",
+          "path": "topic-1/words/school.mp3"
+        },
+        {
+          "text": "Teacher",
+          "translation": "Cô giáo",
+          "path": "topic-1/words/teacher.mp3"
+        },
+        {
+          "text": "Friend",
+          "translation": "Bạn bè",
+          "path": "topic-1/words/friend.mp3"
+        },
+        {
+          "text": "Book",
+          "translation": "Quyển sách",
+          "path": "topic-1/words/book.mp3"
+        },
+        {
+          "text": "Bag",
+          "translation": "Cặp sách",
+          "path": "topic-1/words/bag.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Hello, teacher!",
+          "translation": "Con chào cô giáo!",
+          "path": "topic-1/phrases/hello-teacher.mp3"
+        },
+        {
+          "text": "This is my school.",
+          "translation": "Đây là trường của con.",
+          "path": "topic-1/phrases/this-is-my-school.mp3"
+        },
+        {
+          "text": "I love my school.",
+          "translation": "Con yêu trường của con.",
+          "path": "topic-1/phrases/i-love-my-school.mp3"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Bản thân bé",
+      "words": [
+        {
+          "text": "Face",
+          "translation": "Khuôn mặt",
+          "path": "topic-2/words/face.mp3"
+        },
+        {
+          "text": "Eyes",
+          "translation": "Đôi mắt",
+          "path": "topic-2/words/eyes.mp3"
+        },
+        {
+          "text": "Nose",
+          "translation": "Cái mũi",
+          "path": "topic-2/words/nose.mp3"
+        },
+        {
+          "text": "Hands",
+          "translation": "Đôi bàn tay",
+          "path": "topic-2/words/hands.mp3"
+        },
+        {
+          "text": "Happy",
+          "translation": "Vui vẻ",
+          "path": "topic-2/words/happy.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "My name is ...",
+          "translation": "Tên của con là ...",
+          "path": "topic-2/phrases/my-name-is.mp3"
+        },
+        {
+          "text": "I am happy.",
+          "translation": "Con đang vui.",
+          "path": "topic-2/phrases/i-am-happy.mp3"
+        },
+        {
+          "text": "These are my eyes.",
+          "translation": "Đây là đôi mắt của con.",
+          "path": "topic-2/phrases/these-are-my-eyes.mp3"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Gia đình bé",
+      "words": [
+        {
+          "text": "Mother",
+          "translation": "Mẹ",
+          "path": "topic-3/words/mother.mp3"
+        },
+        {
+          "text": "Father",
+          "translation": "Bố",
+          "path": "topic-3/words/father.mp3"
+        },
+        {
+          "text": "Baby",
+          "translation": "Em bé",
+          "path": "topic-3/words/baby.mp3"
+        },
+        {
+          "text": "Grandma",
+          "translation": "Bà",
+          "path": "topic-3/words/grandma.mp3"
+        },
+        {
+          "text": "Grandpa",
+          "translation": "Ông",
+          "path": "topic-3/words/grandpa.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "This is my family.",
+          "translation": "Đây là gia đình của con.",
+          "path": "topic-3/phrases/this-is-my-family.mp3"
+        },
+        {
+          "text": "I love my mother.",
+          "translation": "Con yêu mẹ.",
+          "path": "topic-3/phrases/i-love-my-mother.mp3"
+        },
+        {
+          "text": "Hello, grandpa!",
+          "translation": "Con chào ông!",
+          "path": "topic-3/phrases/hello-grandpa.mp3"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Nghề nghiệp",
+      "words": [
+        {
+          "text": "Teacher",
+          "translation": "Giáo viên",
+          "path": "topic-4/words/teacher.mp3"
+        },
+        {
+          "text": "Doctor",
+          "translation": "Bác sĩ",
+          "path": "topic-4/words/doctor.mp3"
+        },
+        {
+          "text": "Farmer",
+          "translation": "Nông dân",
+          "path": "topic-4/words/farmer.mp3"
+        },
+        {
+          "text": "Cook",
+          "translation": "Đầu bếp",
+          "path": "topic-4/words/cook.mp3"
+        },
+        {
+          "text": "Police officer",
+          "translation": "Cảnh sát",
+          "path": "topic-4/words/police-officer.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "She is a teacher.",
+          "translation": "Cô ấy là giáo viên.",
+          "path": "topic-4/phrases/she-is-a-teacher.mp3"
+        },
+        {
+          "text": "He is a doctor.",
+          "translation": "Chú ấy là bác sĩ.",
+          "path": "topic-4/phrases/he-is-a-doctor.mp3"
+        },
+        {
+          "text": "I want to be a teacher.",
+          "translation": "Con muốn làm giáo viên.",
+          "path": "topic-4/phrases/i-want-to-be-a-teacher.mp3"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Động vật",
+      "words": [
+        {
+          "text": "Cat",
+          "translation": "Con mèo",
+          "path": "topic-5/words/cat.mp3"
+        },
+        {
+          "text": "Dog",
+          "translation": "Con chó",
+          "path": "topic-5/words/dog.mp3"
+        },
+        {
+          "text": "Bird",
+          "translation": "Con chim",
+          "path": "topic-5/words/bird.mp3"
+        },
+        {
+          "text": "Fish",
+          "translation": "Con cá",
+          "path": "topic-5/words/fish.mp3"
+        },
+        {
+          "text": "Elephant",
+          "translation": "Con voi",
+          "path": "topic-5/words/elephant.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "It is a cat.",
+          "translation": "Đó là con mèo.",
+          "path": "topic-5/phrases/it-is-a-cat.mp3"
+        },
+        {
+          "text": "I see a dog.",
+          "translation": "Con nhìn thấy một con chó.",
+          "path": "topic-5/phrases/i-see-a-dog.mp3"
+        },
+        {
+          "text": "The bird can fly.",
+          "translation": "Con chim có thể bay.",
+          "path": "topic-5/phrases/the-bird-can-fly.mp3"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Thực vật",
+      "words": [
+        {
+          "text": "Tree",
+          "translation": "Cây xanh",
+          "path": "topic-6/words/tree.mp3"
+        },
+        {
+          "text": "Flower",
+          "translation": "Bông hoa",
+          "path": "topic-6/words/flower.mp3"
+        },
+        {
+          "text": "Leaf",
+          "translation": "Lá cây",
+          "path": "topic-6/words/leaf.mp3"
+        },
+        {
+          "text": "Apple",
+          "translation": "Quả táo",
+          "path": "topic-6/words/apple.mp3"
+        },
+        {
+          "text": "Banana",
+          "translation": "Quả chuối",
+          "path": "topic-6/words/banana.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "I see a flower.",
+          "translation": "Con nhìn thấy một bông hoa.",
+          "path": "topic-6/phrases/i-see-a-flower.mp3"
+        },
+        {
+          "text": "The tree is green.",
+          "translation": "Cây có màu xanh.",
+          "path": "topic-6/phrases/the-tree-is-green.mp3"
+        },
+        {
+          "text": "I like bananas.",
+          "translation": "Con thích chuối.",
+          "path": "topic-6/phrases/i-like-bananas.mp3"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Giao thông",
+      "words": [
+        {
+          "text": "Car",
+          "translation": "Ô tô",
+          "path": "topic-7/words/car.mp3"
+        },
+        {
+          "text": "Bus",
+          "translation": "Xe buýt",
+          "path": "topic-7/words/bus.mp3"
+        },
+        {
+          "text": "Bike",
+          "translation": "Xe đạp",
+          "path": "topic-7/words/bike.mp3"
+        },
+        {
+          "text": "Train",
+          "translation": "Tàu hỏa",
+          "path": "topic-7/words/train.mp3"
+        },
+        {
+          "text": "Boat",
+          "translation": "Thuyền",
+          "path": "topic-7/words/boat.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "I go by bus.",
+          "translation": "Con đi bằng xe buýt.",
+          "path": "topic-7/phrases/i-go-by-bus.mp3"
+        },
+        {
+          "text": "This is a car.",
+          "translation": "Đây là ô tô.",
+          "path": "topic-7/phrases/this-is-a-car.mp3"
+        },
+        {
+          "text": "Stop and look.",
+          "translation": "Dừng lại và quan sát.",
+          "path": "topic-7/phrases/stop-and-look.mp3"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Tết",
+      "words": [
+        {
+          "text": "Peach blossom",
+          "translation": "Hoa đào",
+          "path": "topic-8/words/peach-blossom.mp3"
+        },
+        {
+          "text": "Apricot blossom",
+          "translation": "Hoa mai",
+          "path": "topic-8/words/apricot-blossom.mp3"
+        },
+        {
+          "text": "Lucky money",
+          "translation": "Lì xì",
+          "path": "topic-8/words/lucky-money.mp3"
+        },
+        {
+          "text": "Banh chung",
+          "translation": "Bánh chưng",
+          "path": "topic-8/words/banh-chung.mp3"
+        },
+        {
+          "text": "Fireworks",
+          "translation": "Pháo hoa",
+          "path": "topic-8/words/fireworks.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Happy New Year!",
+          "translation": "Chúc mừng năm mới!",
+          "path": "topic-8/phrases/happy-new-year.mp3"
+        },
+        {
+          "text": "I see peach blossoms.",
+          "translation": "Con nhìn thấy hoa đào.",
+          "path": "topic-8/phrases/i-see-peach-blossoms.mp3"
+        },
+        {
+          "text": "This is lucky money.",
+          "translation": "Đây là bao lì xì.",
+          "path": "topic-8/phrases/this-is-lucky-money.mp3"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Hiện tượng tự nhiên",
+      "words": [
+        {
+          "text": "Sunny",
+          "translation": "Có nắng",
+          "path": "topic-9/words/sunny.mp3"
+        },
+        {
+          "text": "Rainy",
+          "translation": "Có mưa",
+          "path": "topic-9/words/rainy.mp3"
+        },
+        {
+          "text": "Windy",
+          "translation": "Có gió",
+          "path": "topic-9/words/windy.mp3"
+        },
+        {
+          "text": "Cloudy",
+          "translation": "Nhiều mây",
+          "path": "topic-9/words/cloudy.mp3"
+        },
+        {
+          "text": "Rainbow",
+          "translation": "Cầu vồng",
+          "path": "topic-9/words/rainbow.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "It is sunny.",
+          "translation": "Trời có nắng.",
+          "path": "topic-9/phrases/it-is-sunny.mp3"
+        },
+        {
+          "text": "It is rainy today.",
+          "translation": "Hôm nay trời mưa.",
+          "path": "topic-9/phrases/it-is-rainy-today.mp3"
+        },
+        {
+          "text": "Look at the rainbow!",
+          "translation": "Nhìn cầu vồng kìa!",
+          "path": "topic-9/phrases/look-at-the-rainbow.mp3"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Quê hương, đất nước, Bác Hồ",
+      "words": [
+        {
+          "text": "Vietnam",
+          "translation": "Việt Nam",
+          "path": "topic-10/words/vietnam.mp3"
+        },
+        {
+          "text": "Flag",
+          "translation": "Lá cờ",
+          "path": "topic-10/words/flag.mp3"
+        },
+        {
+          "text": "Map",
+          "translation": "Bản đồ",
+          "path": "topic-10/words/map.mp3"
+        },
+        {
+          "text": "River",
+          "translation": "Dòng sông",
+          "path": "topic-10/words/river.mp3"
+        },
+        {
+          "text": "Uncle Ho",
+          "translation": "Bác Hồ",
+          "path": "topic-10/words/uncle-ho.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "I love Vietnam.",
+          "translation": "Con yêu Việt Nam.",
+          "path": "topic-10/phrases/i-love-vietnam.mp3"
+        },
+        {
+          "text": "This is our flag.",
+          "translation": "Đây là lá cờ của chúng ta.",
+          "path": "topic-10/phrases/this-is-our-flag.mp3"
+        },
+        {
+          "text": "Hello, Uncle Ho!",
+          "translation": "Chúng cháu kính chào Bác Hồ!",
+          "path": "topic-10/phrases/hello-uncle-ho.mp3"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Trường tiểu học",
+      "words": [
+        {
+          "text": "Primary school",
+          "translation": "Trường tiểu học",
+          "path": "topic-11/words/primary-school.mp3"
+        },
+        {
+          "text": "Classroom",
+          "translation": "Lớp học",
+          "path": "topic-11/words/classroom.mp3"
+        },
+        {
+          "text": "Student",
+          "translation": "Học sinh",
+          "path": "topic-11/words/student.mp3"
+        },
+        {
+          "text": "Pencil",
+          "translation": "Bút chì",
+          "path": "topic-11/words/pencil.mp3"
+        },
+        {
+          "text": "Ruler",
+          "translation": "Thước kẻ",
+          "path": "topic-11/words/ruler.mp3"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "This is my primary school.",
+          "translation": "Đây là trường tiểu học của con.",
+          "path": "topic-11/phrases/this-is-my-primary-school.mp3"
+        },
+        {
+          "text": "I have a pencil.",
+          "translation": "Con có một chiếc bút chì.",
+          "path": "topic-11/phrases/i-have-a-pencil.mp3"
+        },
+        {
+          "text": "I am a student.",
+          "translation": "Con là học sinh.",
+          "path": "topic-11/phrases/i-am-a-student.mp3"
+        }
+      ]
+    }
+  ],
+  "note": "Audio paths are reserved for future uploaded MP3 files. Until a file exists, the app uses browser SpeechSynthesis as a fallback."
+}
