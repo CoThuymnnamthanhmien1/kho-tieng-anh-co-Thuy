@@ -34,6 +34,14 @@ Trong GitHub, mở **Settings → Pages** và chọn **Build and deployment → 
 Build command: `npm install && npm run build`  
 Output directory: `dist`
 
+## Bài hát gợi ý theo 11 chủ đề
+
+Mỗi chủ đề có danh sách liên kết video tham khảo trong mục **Bài hát**. Các liên kết mở nội dung bên ngoài (chủ yếu YouTube); ứng dụng không lưu trữ hoặc phân phối lại tệp nhạc. Giáo viên/phụ huynh cần xem trước, đồng hành cùng trẻ và kiểm tra điều kiện sử dụng của từng video.
+
+## PWA và dùng ngoại tuyến
+
+Ứng dụng có web manifest và service worker để lưu bộ khung ứng dụng cùng các tài nguyên đã mở vào bộ nhớ đệm. Lần truy cập đầu cần có Internet; khả năng dùng ngoại tuyến phụ thuộc việc tài nguyên đã được tải và trình duyệt hỗ trợ service worker.
+
 ## Giới hạn quan trọng của phiên bản đầu
 
 Đây mới là frontend thử nghiệm. Quản trị chủ đề lưu trong localStorage của trình duyệt đang dùng; thay đổi không đồng bộ giữa các thiết bị.
