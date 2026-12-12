@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-team-co-thuy-v4";
+const CACHE_NAME = "english-team-co-thuy-v5";
 const APP_BASE = self.registration.scope;
 const APP_SHELL = [
   APP_BASE,
