@@ -48,6 +48,12 @@ The 55 vocabulary illustrations are delivered as individual WebP files in 11 top
 
 For teacher-managed shared uploads and replacements, connect a protected backend/storage service with teacher-only write access. Do not store children's personal information or recordings in the public asset folder.
 
+## 11 video bài hát minh họa
+
+The deployment workflow generates one MP4 for each original song using the existing song MP3 and the five matching WebP vocabulary illustrations for that topic. Each video uses gentle zoom motion, an opening title card, one bilingual lyric card per sung line, and a closing encouragement card. The MP4 soundtrack is the existing local MP3; the app plays the video directly in its song section. No YouTube embed or external video service is required.
+
+Videos are generated at 1280×720, 24 fps, with Vietnamese captions. The output files are placed under `public/assets/music/videos/` and cover images under `public/assets/music/covers/`.
+
 ## Bộ 11 bài hát của Team cô Thúy
 
 Each topic includes original English lyrics, Vietnamese translations, movement suggestions and a local MP3 path in `src/data.ts`. Eleven MP3 tracks have now been generated locally with an offline English female-style synthetic voice (rhythmic sing-song/chant rather than a human singer) and original synthesized accompaniment. Download `Team_Co_Thuy_11_Bai_Hat_MP3.zip` from the conversation, then upload it to `assets-upload/`; GitHub Actions imports and validates all 11 tracks. The website player uses the local MP3 when available. See `public/assets/music/README.md` for the voice/production note.
