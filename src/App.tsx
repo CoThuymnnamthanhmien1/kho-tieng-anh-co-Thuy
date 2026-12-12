@@ -20,6 +20,22 @@ const sections: { name: Section; icon: string; description: string }[] = [
 ];
 
 const storageKey = "english-team-co-thuy-topics-v1";
+const illustrationSprite = "./assets/illustrations.svg";
+
+function slugify(value: string): string {
+  return value.toLowerCase().normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+function Illustration({ symbol, className, label }: { symbol: string; className: string; label: string }) {
+  return (
+    <svg className={className} viewBox="0 0 240 180" role="img" aria-label={label}>
+      <use href={`${illustrationSprite}#${symbol}`} />
+    </svg>
+  );
+}
 
 function loadTopics(): Topic[] {
   try {
@@ -256,7 +272,7 @@ export default function App() {
                     <button className="topic-card" key={topic.id} onClick={() => openTopic(topic)}>
                       <span className="topic-card-top">
                         <span className="topic-number">CHỦ ĐỀ {String(index + 1).padStart(2, "0")}</span>
-                        <span className="topic-emoji">{topic.emoji}</span>
+                        <Illustration symbol={`topic-${topic.id}`} className="topic-illustration" label={topic.title} />
                       </span>
                       <strong>{topic.title}</strong>
                       <span className="topic-english">{topic.english}</span>
@@ -270,7 +286,7 @@ export default function App() {
               <div className="topic-detail">
                 <button className="back-link" onClick={() => setSelectedId(null)}><ArrowLeft size={17}/> Tất cả chủ đề</button>
                 <div className="detail-heading">
-                  <div className="detail-emoji">{selectedTopic.emoji}</div>
+                  <Illustration symbol={`topic-${selectedTopic.id}`} className="detail-illustration" label={selectedTopic.title} />
                   <div>
                     <span className="eyebrow blue">CHỦ ĐỀ HỌC TẬP</span>
                     <h2>{selectedTopic.title}</h2>
@@ -311,7 +327,7 @@ export default function App() {
                           <div className="word-grid">
                             {learning.words.map((word) => (
                               <article className="word-card" key={word.english}>
-                                <span className="word-emoji">{word.emoji}</span>
+                                <Illustration symbol={`word-${selectedTopic.id}-${slugify(word.english)}`} className="word-illustration" label={word.vietnamese} />
                                 <strong>{word.english}</strong>
                                 <span>{word.vietnamese}</span>
                                 <small>{word.pronunciation}</small>
