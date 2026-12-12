@@ -1,0 +1,19 @@
+{
+  "name": "Làm quen tiếng Anh cùng cô và trò – Team cô Thúy",
+  "short_name": "English cùng cô",
+  "description": "Ứng dụng làm quen tiếng Anh cho trẻ mầm non.",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#E1F5FE",
+  "theme_color": "#29B6F6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
