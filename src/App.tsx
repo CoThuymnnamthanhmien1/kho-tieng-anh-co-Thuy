@@ -59,6 +59,24 @@ function speakEnglish(text: string): void {
   speech.speak(utterance);
 }
 
+function audioPathFor(topicId: number, kind: "words" | "phrases", text: string): string {
+  return `./assets/audio/topic-${topicId}/${kind}/${slugify(text)}.mp3`;
+}
+
+function playLearningAudio(text: string, path: string): void {
+  // Use a recorded MP3 when the team uploads one; otherwise use the free browser voice.
+  void fetch(path, { method: "HEAD" })
+    .then((response) => {
+      if (!response.ok) {
+        speakEnglish(text);
+        return;
+      }
+      const player = new Audio(path);
+      void player.play().catch(() => speakEnglish(text));
+    })
+    .catch(() => speakEnglish(text));
+}
+
 function QuizActivity({
   title,
   intro,
@@ -331,7 +349,7 @@ export default function App() {
                                 <strong>{word.english}</strong>
                                 <span>{word.vietnamese}</span>
                                 <small>{word.pronunciation}</small>
-                                <button className="sound-button" onClick={() => speakEnglish(word.english)}><Volume2 size={16}/> Nghe phát âm</button>
+                                <button className="sound-button" onClick={() => playLearningAudio(word.english, audioPathFor(selectedTopic.id, "words", word.english))}><Volume2 size={16}/> Nghe phát âm</button>
                               </article>
                             ))}
                           </div>
@@ -350,7 +368,7 @@ export default function App() {
                                 <span className="phrase-number">CÂU {index + 1}</span>
                                 <strong>{phrase.english}</strong>
                                 <span>{phrase.vietnamese}</span>
-                                <button className="sound-button" onClick={() => speakEnglish(phrase.english)}><Volume2 size={16}/> Nghe câu mẫu</button>
+                                <button className="sound-button" onClick={() => playLearningAudio(phrase.english, audioPathFor(selectedTopic.id, "phrases", phrase.english))}><Volume2 size={16}/> Nghe câu mẫu</button>
                               </article>
                             ))}
                           </div>
