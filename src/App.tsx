@@ -1,11 +1,11 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   ArrowLeft, ArrowRight, BookOpen, CheckCircle2, ExternalLink, GraduationCap,
   Heart, Headphones, LockKeyhole, Pencil, Plus, RotateCcw, Save,
   ShieldCheck, Sparkles, Star, Trash2, Volume2, Users, Music,
   Target, Gamepad2, Lightbulb, Home
 } from "lucide-react";
-import { initialTopics, topicContent, type Topic, type QuizQuestion } from "./data";
+import { initialTopics, topicContent, type Topic, type QuizQuestion, type SongResource } from "./data";
 
 type View = "learn" | "parents" | "admin";
 type Section = "Từ vựng" | "Nghe và nói" | "Bài hát" | "Trò chơi" | "Bài tập" | "Góc phụ huynh";
@@ -13,7 +13,7 @@ type Section = "Từ vựng" | "Nghe và nói" | "Bài hát" | "Trò chơi" | "B
 const sections: { name: Section; icon: string; description: string }[] = [
   { name: "Từ vựng", icon: "📚", description: "Học từ mới qua hình ảnh" },
   { name: "Nghe và nói", icon: "🎧", description: "Nghe câu mẫu và luyện nói" },
-  { name: "Bài hát", icon: "🎵", description: "Đọc vè tiếng Anh vui nhộn" },
+  { name: "Bài hát", icon: "🎵", description: "Nghe nhạc, hát theo và vận động" },
   { name: "Trò chơi", icon: "🎮", description: "Chơi và khám phá" },
   { name: "Bài tập", icon: "✏️", description: "Luyện tập nhẹ nhàng" },
   { name: "Góc phụ huynh", icon: "👨‍👩‍👧", description: "Bố mẹ cùng học với bé" }
@@ -79,6 +79,89 @@ function playLearningAudio(text: string, path: string): void {
       void player.play().catch(() => speakEnglish(text));
     })
     .catch(() => speakEnglish(text));
+}
+
+function SongCard({ song }: { song: SongResource }) {
+  const [audioAvailable, setAudioAvailable] = useState<boolean | null>(null);
+  const [lineIndex, setLineIndex] = useState(0);
+
+  useEffect(() => {
+    let active = true;
+    fetch(song.audioPath, { method: "HEAD" })
+      .then((response) => { if (active) setAudioAvailable(response.ok); })
+      .catch(() => { if (active) setAudioAvailable(false); });
+    return () => { active = false; };
+  }, [song.audioPath]);
+
+  const currentLine = song.lyrics[lineIndex];
+
+  return (
+    <article className="original-song-card">
+      <div className="original-song-heading">
+        <span className="song-cover-art">🎤</span>
+        <div className="original-song-title">
+          <span className="eyebrow blue">BÀI HÁT NGUYÊN BẢN · TEAM CÔ THÚY</span>
+          <h3>{song.title}</h3>
+          <p>{song.note}</p>
+          <small>{song.duration} · {song.language}</small>
+        </div>
+      </div>
+
+      {audioAvailable ? (
+        <div className="local-song-player">
+          <div><strong>🎵 Bản nhạc của lớp mình</strong><small>Phát trực tiếp trong ứng dụng – không cần YouTube</small></div>
+          <audio controls preload="none" src={song.audioPath}>
+            Trình duyệt chưa hỗ trợ phát âm thanh.
+          </audio>
+        </div>
+      ) : (
+        <div className="song-production-status">
+          <Headphones size={20}/>
+          <div>
+            <strong>Bản nhạc có giọng hát đang được sản xuất</strong>
+            <p>Hiện lời bài hát đã có trong ứng dụng. Sau khi có file MP3 hoàn chỉnh, trình phát nhạc trực tiếp sẽ tự xuất hiện tại đây.</p>
+          </div>
+          <span className="song-status-pill">Chờ MP3</span>
+        </div>
+      )}
+
+      <div className="song-lyrics-heading">
+        <div><strong>Sing along – Hát theo lời</strong><small>Tiếng Anh kèm nghĩa tiếng Việt</small></div>
+        <button className="sound-button" onClick={() => speakEnglish(song.lyrics.map(line => line.english).join(" "))}>
+          <Volume2 size={15}/> Nghe lời mẫu
+        </button>
+      </div>
+      <div className="song-lyrics-list">
+        {song.lyrics.map((line, index) => (
+          <button
+            className={index === lineIndex ? "song-lyric-line active" : "song-lyric-line"}
+            key={index}
+            onClick={() => { setLineIndex(index); speakEnglish(line.english); }}
+          >
+            <span className="song-line-number">{index + 1}</span>
+            <span><strong>{line.english}</strong><small>{line.vietnamese}</small></span>
+            <Volume2 size={15}/>
+          </button>
+        ))}
+      </div>
+      <div className="song-follow-line">
+        <div>
+          <small>CÂU LUYỆN HÁT</small>
+          <strong>{currentLine?.english}</strong>
+          <span>{currentLine?.vietnamese}</span>
+        </div>
+        <button className="primary-button" onClick={() => {
+          const next = (lineIndex + 1) % song.lyrics.length;
+          setLineIndex(next);
+          speakEnglish(song.lyrics[next].english);
+        }}>Câu tiếp theo <ArrowRight size={15}/></button>
+      </div>
+      <div className="song-movements">
+        <strong>💃 Vận động minh họa</strong>
+        <ol>{song.movements.map((movement, index) => <li key={index}>{movement}</li>)}</ol>
+      </div>
+    </article>
+  );
 }
 
 function QuizActivity({
@@ -391,52 +474,22 @@ export default function App() {
 
                       {section === "Bài hát" && (
                         <div className="songs-section">
-                          <div className="song-links">
-                            <div className="song-links-heading">
-                              <div>
-                                <span className="eyebrow blue">KHO ÂM NHẠC THEO CHỦ ĐỀ</span>
-                                <h3>Nghe nhạc và hát theo 🎵</h3>
-                                <p>Bé nghe bài hát trước, sau đó cùng cô và bố mẹ hát, làm động tác minh họa.</p>
-                              </div>
-                              <span className="panel-bubble">🎧</span>
+                          <div className="song-library-intro">
+                            <span className="large-emoji">🎶</span>
+                            <div>
+                              <span className="eyebrow blue">ÂM NHẠC NGUYÊN BẢN CỦA LỚP</span>
+                              <h3>Let's sing together!</h3>
+                              <p>Mỗi chủ đề có một bài hát riêng, lời tiếng Anh, nghĩa tiếng Việt và động tác để bé hát cùng cô, cùng bố mẹ.</p>
                             </div>
-                            <div className="song-link-grid">
-                              {learning.songs.map((song) => (
-                                <article className="song-link-card" key={song.url}>
-                                  {song.videoId ? (
-                                    <div className="song-video">
-                                      <iframe
-                                        src={`https://www.youtube-nocookie.com/embed/${song.videoId}?rel=0`}
-                                        title={song.title}
-                                        loading="lazy"
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                        referrerPolicy="strict-origin-when-cross-origin"
-                                        allowFullScreen
-                                      />
-                                    </div>
-                                  ) : (
-                                    <div className="song-link-icon">🎶</div>
-                                  )}
-                                  <div className="song-link-copy">
-                                    <strong>{song.title}</strong>
-                                    <span>{song.artist} · {song.language}</span>
-                                    <p>{song.note}</p>
-                                    <a href={song.url} target="_blank" rel="noreferrer">
-                                      {song.videoId ? "Mở trên YouTube" : "Mở nguồn bài hát"} <ExternalLink size={14}/>
-                                    </a>
-                                  </div>
-                                </article>
-                              ))}
-                            </div>
-                            <p className="parent-tip">Nhạc được phát từ nguồn video bên ngoài, cần có Internet. Nếu video không phát ngay trong khung, nhấn nút mở nguồn. Người lớn nên xem trước nội dung và đồng hành cùng bé.</p>
                           </div>
+                          {learning.songs.map((song) => <SongCard song={song} key={song.title}/>)}
                           <details className="chant-details">
-                            <summary>Vè vận động bổ trợ – cô đọc mẫu</summary>
+                            <summary>Hoạt động vè bổ trợ – cô đọc mẫu</summary>
                             <div className="chant-card">
                               <span className="large-emoji">👏</span>
                               <span className="eyebrow blue">HOẠT ĐỘNG BỔ TRỢ</span>
                               <h3>Let's chant and move!</h3>
-                              <p className="chant-note">Sau khi nghe nhạc, cô có thể đọc vè theo nhịp để bé vỗ tay và vận động.</p>
+                              <p className="chant-note">Vè là hoạt động phụ sau bài hát; cô có thể đọc theo nhịp để bé vỗ tay và vận động.</p>
                               <div className="chant-lines">
                                 {learning.chant.map((line, index) => <p key={index}>{line}</p>)}
                               </div>
