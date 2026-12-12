@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Team Co Thuy – Preschool English Illustration Library</title>
+  <desc>Original SVG flashcard and topic-cover symbols for the 11 kindergarten English topics.</desc>
+  <symbol id="topic-1" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#E1F5FE"/>
+    <circle cx="45" cy="45" r="23" fill="#B3E5FC" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#B3E5FC" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#0288D1" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🏫</text>
+    <circle cx="76" cy="155" r="7" fill="#0288D1" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#0288D1" opacity=".5"/>
+  </symbol>
+<symbol id="topic-2" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#FFF1F7"/>
+    <circle cx="45" cy="45" r="23" fill="#FFD6E8" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#FFD6E8" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#D9579B" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👧</text>
+    <circle cx="76" cy="155" r="7" fill="#D9579B" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#D9579B" opacity=".5"/>
+  </symbol>
+<symbol id="topic-3" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#FFF6E5"/>
+    <circle cx="45" cy="45" r="23" fill="#FFE0A3" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#FFE0A3" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#D88A22" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👨‍👩‍👧</text>
+    <circle cx="76" cy="155" r="7" fill="#D88A22" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#D88A22" opacity=".5"/>
+  </symbol>
+<symbol id="topic-4" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#F1ECFF"/>
+    <circle cx="45" cy="45" r="23" fill="#DCD0FF" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#DCD0FF" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#7856C5" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👩‍⚕️</text>
+    <circle cx="76" cy="155" r="7" fill="#7856C5" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#7856C5" opacity=".5"/>
+  </symbol>
+<symbol id="topic-5" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#EAF8EE"/>
+    <circle cx="45" cy="45" r="23" fill="#BCE8C8" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#BCE8C8" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#31945A" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🐘</text>
+    <circle cx="76" cy="155" r="7" fill="#31945A" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#31945A" opacity=".5"/>
+  </symbol>
+<symbol id="topic-6" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#F7FBE8"/>
+    <circle cx="45" cy="45" r="23" fill="#E0EFA8" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#E0EFA8" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#83A62E" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌻</text>
+    <circle cx="76" cy="155" r="7" fill="#83A62E" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#83A62E" opacity=".5"/>
+  </symbol>
+<symbol id="topic-7" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#E8F7FF"/>
+    <circle cx="45" cy="45" r="23" fill="#B8E8FF" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#B8E8FF" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#2386C2" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🚗</text>
+    <circle cx="76" cy="155" r="7" fill="#2386C2" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#2386C2" opacity=".5"/>
+  </symbol>
+<symbol id="topic-8" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#FFF0E8"/>
+    <circle cx="45" cy="45" r="23" fill="#FFD2BC" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#FFD2BC" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#D96C40" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧧</text>
+    <circle cx="76" cy="155" r="7" fill="#D96C40" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#D96C40" opacity=".5"/>
+  </symbol>
+<symbol id="topic-9" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#EEF5FF"/>
+    <circle cx="45" cy="45" r="23" fill="#D3E3FF" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#D3E3FF" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#567ED1" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌦️</text>
+    <circle cx="76" cy="155" r="7" fill="#567ED1" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#567ED1" opacity=".5"/>
+  </symbol>
+<symbol id="topic-10" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#FFF6D8"/>
+    <circle cx="45" cy="45" r="23" fill="#FFE59A" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#FFE59A" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#C18B17" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🇻🇳</text>
+    <circle cx="76" cy="155" r="7" fill="#C18B17" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#C18B17" opacity=".5"/>
+  </symbol>
+<symbol id="topic-11" viewBox="0 0 320 210">
+    <rect x="3" y="3" width="314" height="204" rx="30" fill="#EAF7FF"/>
+    <circle cx="45" cy="45" r="23" fill="#C7E7FF" opacity=".75"/>
+    <circle cx="278" cy="161" r="34" fill="#C7E7FF" opacity=".65"/>
+    <path d="M22 162 Q70 115 115 166 T220 162 T302 154" fill="none" stroke="#287FAF" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <path d="M250 30 l7 15 16 2 -12 10 3 16 -14 -8 -14 8 3 -16 -12 -10 16 -2z" fill="#FFD45B"/>
+    <text x="160" y="139" text-anchor="middle" font-size="91" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🎒</text>
+    <circle cx="76" cy="155" r="7" fill="#287FAF" opacity=".5"/>
+    <circle cx="248" cy="70" r="6" fill="#287FAF" opacity=".5"/>
+  </symbol>
+<symbol id="word-1-school" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E1F5FE"/>
+    <circle cx="39" cy="38" r="19" fill="#B3E5FC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B3E5FC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#0288D1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🏫</text>
+  </symbol>
+<symbol id="word-1-teacher" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E1F5FE"/>
+    <circle cx="39" cy="38" r="19" fill="#B3E5FC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B3E5FC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#0288D1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👩‍🏫</text>
+  </symbol>
+<symbol id="word-1-friend" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E1F5FE"/>
+    <circle cx="39" cy="38" r="19" fill="#B3E5FC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B3E5FC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#0288D1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧒</text>
+  </symbol>
+<symbol id="word-1-book" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E1F5FE"/>
+    <circle cx="39" cy="38" r="19" fill="#B3E5FC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B3E5FC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#0288D1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">📖</text>
+  </symbol>
+<symbol id="word-1-bag" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E1F5FE"/>
+    <circle cx="39" cy="38" r="19" fill="#B3E5FC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B3E5FC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#0288D1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🎒</text>
+  </symbol>
+<symbol id="word-2-face" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF1F7"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD6E8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD6E8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D9579B" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">😊</text>
+  </symbol>
+<symbol id="word-2-eyes" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF1F7"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD6E8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD6E8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D9579B" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👀</text>
+  </symbol>
+<symbol id="word-2-nose" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF1F7"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD6E8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD6E8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D9579B" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👃</text>
+  </symbol>
+<symbol id="word-2-hands" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF1F7"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD6E8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD6E8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D9579B" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👏</text>
+  </symbol>
+<symbol id="word-2-happy" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF1F7"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD6E8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD6E8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D9579B" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">😄</text>
+  </symbol>
+<symbol id="word-3-mother" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6E5"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE0A3" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE0A3" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D88A22" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👩</text>
+  </symbol>
+<symbol id="word-3-father" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6E5"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE0A3" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE0A3" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D88A22" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👨</text>
+  </symbol>
+<symbol id="word-3-baby" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6E5"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE0A3" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE0A3" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D88A22" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👶</text>
+  </symbol>
+<symbol id="word-3-grandma" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6E5"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE0A3" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE0A3" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D88A22" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👵</text>
+  </symbol>
+<symbol id="word-3-grandpa" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6E5"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE0A3" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE0A3" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D88A22" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👴</text>
+  </symbol>
+<symbol id="word-4-teacher" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F1ECFF"/>
+    <circle cx="39" cy="38" r="19" fill="#DCD0FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#DCD0FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#7856C5" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👩‍🏫</text>
+  </symbol>
+<symbol id="word-4-doctor" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F1ECFF"/>
+    <circle cx="39" cy="38" r="19" fill="#DCD0FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#DCD0FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#7856C5" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧑‍⚕️</text>
+  </symbol>
+<symbol id="word-4-farmer" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F1ECFF"/>
+    <circle cx="39" cy="38" r="19" fill="#DCD0FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#DCD0FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#7856C5" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👨‍🌾</text>
+  </symbol>
+<symbol id="word-4-cook" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F1ECFF"/>
+    <circle cx="39" cy="38" r="19" fill="#DCD0FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#DCD0FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#7856C5" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👩‍🍳</text>
+  </symbol>
+<symbol id="word-4-police-officer" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F1ECFF"/>
+    <circle cx="39" cy="38" r="19" fill="#DCD0FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#DCD0FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#7856C5" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">👮</text>
+  </symbol>
+<symbol id="word-5-cat" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF8EE"/>
+    <circle cx="39" cy="38" r="19" fill="#BCE8C8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#BCE8C8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#31945A" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🐱</text>
+  </symbol>
+<symbol id="word-5-dog" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF8EE"/>
+    <circle cx="39" cy="38" r="19" fill="#BCE8C8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#BCE8C8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#31945A" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🐶</text>
+  </symbol>
+<symbol id="word-5-bird" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF8EE"/>
+    <circle cx="39" cy="38" r="19" fill="#BCE8C8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#BCE8C8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#31945A" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🐦</text>
+  </symbol>
+<symbol id="word-5-fish" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF8EE"/>
+    <circle cx="39" cy="38" r="19" fill="#BCE8C8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#BCE8C8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#31945A" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🐟</text>
+  </symbol>
+<symbol id="word-5-elephant" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF8EE"/>
+    <circle cx="39" cy="38" r="19" fill="#BCE8C8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#BCE8C8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#31945A" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🐘</text>
+  </symbol>
+<symbol id="word-6-tree" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F7FBE8"/>
+    <circle cx="39" cy="38" r="19" fill="#E0EFA8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#E0EFA8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#83A62E" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌳</text>
+  </symbol>
+<symbol id="word-6-flower" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F7FBE8"/>
+    <circle cx="39" cy="38" r="19" fill="#E0EFA8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#E0EFA8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#83A62E" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌼</text>
+  </symbol>
+<symbol id="word-6-leaf" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F7FBE8"/>
+    <circle cx="39" cy="38" r="19" fill="#E0EFA8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#E0EFA8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#83A62E" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍃</text>
+  </symbol>
+<symbol id="word-6-apple" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F7FBE8"/>
+    <circle cx="39" cy="38" r="19" fill="#E0EFA8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#E0EFA8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#83A62E" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍎</text>
+  </symbol>
+<symbol id="word-6-banana" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#F7FBE8"/>
+    <circle cx="39" cy="38" r="19" fill="#E0EFA8" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#E0EFA8" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#83A62E" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍌</text>
+  </symbol>
+<symbol id="word-7-car" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E8F7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#B8E8FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B8E8FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#2386C2" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🚗</text>
+  </symbol>
+<symbol id="word-7-bus" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E8F7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#B8E8FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B8E8FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#2386C2" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🚌</text>
+  </symbol>
+<symbol id="word-7-bike" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E8F7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#B8E8FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B8E8FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#2386C2" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🚲</text>
+  </symbol>
+<symbol id="word-7-train" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E8F7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#B8E8FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B8E8FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#2386C2" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🚆</text>
+  </symbol>
+<symbol id="word-7-boat" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#E8F7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#B8E8FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#B8E8FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#2386C2" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">⛵</text>
+  </symbol>
+<symbol id="word-8-peach-blossom" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF0E8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD2BC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD2BC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D96C40" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌸</text>
+  </symbol>
+<symbol id="word-8-apricot-blossom" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF0E8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD2BC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD2BC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D96C40" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌼</text>
+  </symbol>
+<symbol id="word-8-lucky-money" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF0E8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD2BC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD2BC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D96C40" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧧</text>
+  </symbol>
+<symbol id="word-8-banh-chung" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF0E8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD2BC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD2BC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D96C40" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍃</text>
+  </symbol>
+<symbol id="word-8-fireworks" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF0E8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFD2BC" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFD2BC" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#D96C40" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🎆</text>
+  </symbol>
+<symbol id="word-9-sunny" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EEF5FF"/>
+    <circle cx="39" cy="38" r="19" fill="#D3E3FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#D3E3FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#567ED1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">☀️</text>
+  </symbol>
+<symbol id="word-9-rainy" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EEF5FF"/>
+    <circle cx="39" cy="38" r="19" fill="#D3E3FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#D3E3FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#567ED1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌧️</text>
+  </symbol>
+<symbol id="word-9-windy" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EEF5FF"/>
+    <circle cx="39" cy="38" r="19" fill="#D3E3FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#D3E3FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#567ED1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">💨</text>
+  </symbol>
+<symbol id="word-9-cloudy" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EEF5FF"/>
+    <circle cx="39" cy="38" r="19" fill="#D3E3FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#D3E3FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#567ED1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">☁️</text>
+  </symbol>
+<symbol id="word-9-rainbow" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EEF5FF"/>
+    <circle cx="39" cy="38" r="19" fill="#D3E3FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#D3E3FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#567ED1" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌈</text>
+  </symbol>
+<symbol id="word-10-vietnam" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6D8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE59A" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE59A" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#C18B17" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🇻🇳</text>
+  </symbol>
+<symbol id="word-10-flag" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6D8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE59A" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE59A" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#C18B17" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🚩</text>
+  </symbol>
+<symbol id="word-10-map" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6D8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE59A" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE59A" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#C18B17" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🗺️</text>
+  </symbol>
+<symbol id="word-10-river" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6D8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE59A" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE59A" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#C18B17" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🏞️</text>
+  </symbol>
+<symbol id="word-10-uncle-ho" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#FFF6D8"/>
+    <circle cx="39" cy="38" r="19" fill="#FFE59A" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#FFE59A" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#C18B17" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🌻</text>
+  </symbol>
+<symbol id="word-11-primary-school" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#C7E7FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#C7E7FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#287FAF" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🏫</text>
+  </symbol>
+<symbol id="word-11-classroom" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#C7E7FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#C7E7FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#287FAF" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🏫</text>
+  </symbol>
+<symbol id="word-11-student" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#C7E7FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#C7E7FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#287FAF" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧑‍🎓</text>
+  </symbol>
+<symbol id="word-11-pencil" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#C7E7FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#C7E7FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#287FAF" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">✏️</text>
+  </symbol>
+<symbol id="word-11-ruler" viewBox="0 0 240 180">
+    <rect x="3" y="3" width="234" height="174" rx="25" fill="#EAF7FF"/>
+    <circle cx="39" cy="38" r="19" fill="#C7E7FF" opacity=".78"/>
+    <circle cx="201" cy="143" r="23" fill="#C7E7FF" opacity=".72"/>
+    <path d="M22 139 Q58 115 93 140 T166 139 T220 133" fill="none" stroke="#287FAF" stroke-width="4" stroke-linecap="round" opacity=".22"/>
+    <path d="M183 27 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z" fill="#FFD45B"/>
+    <text x="120" y="119" text-anchor="middle" font-size="77" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">📏</text>
+  </symbol>
+</svg>
