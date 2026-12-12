@@ -27,7 +27,17 @@ export type QuizQuestion = {
   explanation: string;
 };
 
-export type SongResource = { title: string; artist: string; url: string; language: string; note: string; videoId?: string; };
+export type SongLyricLine = { english: string; vietnamese: string; };
+export type SongResource = {
+  title: string;
+  artist: string;
+  language: string;
+  note: string;
+  audioPath: string;
+  duration: string;
+  lyrics: SongLyricLine[];
+  movements: string[];
+};
 
 export type TopicLearningContent = {
   goal: string;
@@ -57,7 +67,7 @@ export const initialTopics: Topic[] = [
 
 export const topicContent: Record<number, TopicLearningContent> = {
   1: {
-    songs: [{"title":"Hello Hello! Can You Clap Your Hands?","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=fN1Cyr0ZK9M","videoId":"fN1Cyr0ZK9M","language":"Tiếng Anh","note":"Bài hát chào hỏi; bé vỗ tay, giậm chân, vươn cao và nói hello."}],
+    songs: [{"title":"Hello, My School!","artist":"Team cô Thúy – Original song","language":"English","duration":"1–1.5 phút","note":"Bài hát chào cô, chào bạn và thể hiện tình yêu trường mầm non.","audioPath":"./assets/music/song-01-hello-my-school.mp3","lyrics":[{"english":"Good morning, good morning,","vietnamese":"Chào buổi sáng, chào buổi sáng,"},{"english":"Hello, my school!","vietnamese":"Xin chào ngôi trường của con!"},{"english":"Hello, teacher,","vietnamese":"Con chào cô giáo,"},{"english":"You are so cool!","vietnamese":"Cô thật tuyệt vời!"},{"english":"Hello, hello, clap your hands!","vietnamese":"Xin chào, xin chào, cùng vỗ tay!"},{"english":"Hello, hello, all my friends!","vietnamese":"Xin chào, xin chào, các bạn của tôi!"},{"english":"We sing, we play,","vietnamese":"Chúng mình cùng hát, cùng chơi,"},{"english":"We learn every day!","vietnamese":"Chúng mình học tập mỗi ngày!"},{"english":"I love my school, hooray!","vietnamese":"Con yêu trường con, thật vui quá!"}],"movements":["Vẫy tay chào ở câu Hello.","Vỗ tay theo nhịp ở điệp khúc.","Chỉ tay quanh lớp khi hát My school.","Dang hai tay thể hiện niềm vui ở câu hooray."]}],
     goal: "Bé nhận biết và nói được một số từ về trường lớp, cô giáo, bạn bè và đồ dùng học tập.",
     words: [
       { english: "School", vietnamese: "Trường học", emoji: "🏫", pronunciation: "/skuːl/" },
@@ -91,7 +101,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Look! This is a book. Can you say book?", vietnamese: "Nhìn này! Đây là quyển sách. Con nói book nhé?" }
   },
   2: {
-    songs: [{"title":"Head Shoulders Knees And Toes","artist":"Super Simple Songs – Noodle & Pals","url":"https://www.youtube.com/watch?v=RuqvGiZi0qg","videoId":"RuqvGiZi0qg","language":"Tiếng Anh","note":"Bé nghe và làm động tác chỉ các bộ phận cơ thể."}],
+    songs: [{"title":"This Is Me!","artist":"Team cô Thúy – Original song","language":"English","duration":"1 phút","note":"Bé nhận biết khuôn mặt, mắt, mũi, bàn tay và cảm xúc vui vẻ.","audioPath":"./assets/music/song-02-this-is-me.mp3","lyrics":[{"english":"This is my face,","vietnamese":"Đây là khuôn mặt của con,"},{"english":"This is my nose,","vietnamese":"Đây là cái mũi của con,"},{"english":"These are my eyes,","vietnamese":"Đây là đôi mắt của con,"},{"english":"And ten little toes!","vietnamese":"Và mười ngón chân bé xinh!"},{"english":"Clap your hands, one, two, three!","vietnamese":"Vỗ tay nào, một, hai, ba!"},{"english":"Smile and say, This is me!","vietnamese":"Mỉm cười và nói: Đây là con!"},{"english":"Touch your nose, touch your eyes,","vietnamese":"Chạm vào mũi, chạm vào mắt,"},{"english":"I'm so happy, what a surprise!","vietnamese":"Con thật vui, vui biết bao!"}],"movements":["Chỉ vào mặt khi hát face.","Chạm nhẹ vào mũi và mắt.","Vỗ tay ba nhịp.","Mỉm cười và chỉ vào bản thân."]}],
     goal: "Bé nhận biết một số từ đơn giản về bản thân, bộ phận cơ thể và cảm xúc.",
     words: [
       { english: "Face", vietnamese: "Khuôn mặt", emoji: "😊", pronunciation: "/feɪs/" },
@@ -125,7 +135,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Touch your nose. Where is your nose?", vietnamese: "Chạm vào mũi nào. Mũi của con ở đâu?" }
   },
   3: {
-    songs: [{"title":"The Family Tree","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=ecm9HEFcfdQ","videoId":"ecm9HEFcfdQ","language":"Tiếng Anh","note":"Bài hát vui về gia đình, có mommy, daddy, grandma, grandpa và friend."}],
+    songs: [{"title":"My Lovely Family","artist":"Team cô Thúy – Original song","language":"English","duration":"1–1.5 phút","note":"Bé gọi tên mẹ, bố, bà, ông và thể hiện tình yêu gia đình.","audioPath":"./assets/music/song-03-my-lovely-family.mp3","lyrics":[{"english":"This is my mother,","vietnamese":"Đây là mẹ của con,"},{"english":"This is my father,","vietnamese":"Đây là bố của con,"},{"english":"This is my grandma,","vietnamese":"Đây là bà của con,"},{"english":"This is my grandpa.","vietnamese":"Đây là ông của con."},{"english":"I love my family,","vietnamese":"Con yêu gia đình của con,"},{"english":"My family loves me!","vietnamese":"Gia đình cũng yêu con!"},{"english":"We hug and smile,","vietnamese":"Chúng ta ôm nhau và mỉm cười,"},{"english":"Together happily!","vietnamese":"Cùng nhau thật hạnh phúc!"}],"movements":["Chỉ vào tranh mẹ, bố, bà, ông theo từng câu.","Vòng tay ôm lấy vai mình.","Mỉm cười và nắm tay bạn bên cạnh."]}],
     goal: "Bé nhận biết và gọi tên một số thành viên gần gũi trong gia đình.",
     words: [
       { english: "Mother", vietnamese: "Mẹ", emoji: "👩", pronunciation: "/ˈmʌð.ər/" },
@@ -159,7 +169,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Who is this? This is my mother.", vietnamese: "Đây là ai? Đây là mẹ của con." }
   },
   4: {
-    songs: [{"title":"When I Grow Up","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=5rdlXji2jR0","videoId":"5rdlXji2jR0","language":"Tiếng Anh","note":"Bé làm quen câu hỏi lớn lên muốn làm nghề gì và một số nghề nghiệp."}],
+    songs: [{"title":"What Do You Want To Be?","artist":"Team cô Thúy – Original song","language":"English","duration":"1–1.5 phút","note":"Bé làm quen nghề giáo viên, bác sĩ, nông dân và ước mơ nghề nghiệp.","audioPath":"./assets/music/song-04-what-do-you-want-to-be.mp3","lyrics":[{"english":"Teacher teaches,","vietnamese":"Cô giáo dạy học,"},{"english":"Doctor cares,","vietnamese":"Bác sĩ chăm sóc mọi người,"},{"english":"Farmer grows,","vietnamese":"Bác nông dân trồng trọt,"},{"english":"Food to share!","vietnamese":"Có thức ăn cho mọi nhà!"},{"english":"What do you want to be?","vietnamese":"Con muốn trở thành ai?"},{"english":"What do you want to be?","vietnamese":"Con muốn trở thành ai?"},{"english":"A teacher, a doctor,","vietnamese":"Một cô giáo, một bác sĩ,"},{"english":"A farmer like me!","vietnamese":"Hay một bác nông dân!"}],"movements":["Làm động tác viết bảng như cô giáo.","Giả vờ nghe nhịp tim như bác sĩ.","Làm động tác gieo hạt và tưới cây.","Đưa tay lên như đang suy nghĩ về ước mơ."]}],
     goal: "Bé nhận biết một số nghề nghiệp quen thuộc và công việc đơn giản của người làm nghề.",
     words: [
       { english: "Teacher", vietnamese: "Giáo viên", emoji: "👩‍🏫", pronunciation: "/ˈtiː.tʃər/" },
@@ -193,7 +203,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Who is he? He is a doctor.", vietnamese: "Chú ấy làm nghề gì? Chú ấy là bác sĩ." }
   },
   5: {
-    songs: [{"title":"I Love My Pet","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=l7QHIxqi6kM","videoId":"l7QHIxqi6kM","language":"Tiếng Anh","note":"Bài hát về chó, mèo, cá và chim; khuyến khích bé yêu thương vật nuôi."},{"title":"Old MacDonald Had A Farm","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=_6HzoUcx3eo","videoId":"_6HzoUcx3eo","language":"Tiếng Anh","note":"Bé nghe tên con vật và bắt chước tiếng kêu."}],
+    songs: [{"title":"Animals Around Us","artist":"Team cô Thúy – Original song","language":"English","duration":"1–1.5 phút","note":"Bé nhận biết mèo, chó, chim, cá và voi qua tiếng kêu, vận động.","audioPath":"./assets/music/song-05-animals-around-us.mp3","lyrics":[{"english":"Little cat says meow, meow, meow!","vietnamese":"Mèo con kêu meo, meo, meo!"},{"english":"Little dog says woof, woof, woof!","vietnamese":"Chó con sủa gâu, gâu, gâu!"},{"english":"Birds fly up into the sky,","vietnamese":"Chim bay cao trên bầu trời,"},{"english":"Little fish swim by and by!","vietnamese":"Cá nhỏ bơi lội tung tăng!"},{"english":"Animals, animals, everywhere!","vietnamese":"Các con vật ở khắp mọi nơi!"},{"english":"Big and small, we love and care!","vietnamese":"To hay nhỏ, chúng mình đều yêu quý!"},{"english":"Jump like a frog, flap like a bird,","vietnamese":"Nhảy như ếch, vỗ cánh như chim,"},{"english":"Let's say animal names we have learned!","vietnamese":"Cùng đọc tên các con vật đã học!"}],"movements":["Làm tai mèo và giả tiếng meow.","Làm hai bàn tay như mõm chó.","Dang hai tay vỗ cánh như chim.","Chụm hai tay làm cá bơi; hai tay tạo vòi voi."]}],
     goal: "Bé nhận biết tên một số con vật quen thuộc và bắt chước âm thanh, vận động của chúng.",
     words: [
       { english: "Cat", vietnamese: "Con mèo", emoji: "🐱", pronunciation: "/kæt/" },
@@ -227,7 +237,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "What animal is this? It is a dog.", vietnamese: "Đây là con vật gì? Đây là con chó." }
   },
   6: {
-    songs: [{"title":"I Love Eating Vegetables","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=pCrX5rR5GZo","videoId":"pCrX5rR5GZo","language":"Tiếng Anh","note":"Bài hát về rau củ, giúp bé nghe từ vựng thực vật và thực phẩm."}],
+    songs: [{"title":"Little Garden","artist":"Team cô Thúy – Original song","language":"English","duration":"1 phút","note":"Bé khám phá hạt giống, cây xanh, hoa, táo và chuối.","audioPath":"./assets/music/song-06-little-garden.mp3","lyrics":[{"english":"Little seed, little seed,","vietnamese":"Hạt giống nhỏ, hạt giống nhỏ,"},{"english":"Grow, grow, grow!","vietnamese":"Lớn lên, lớn lên nào!"},{"english":"Little flower, little flower,","vietnamese":"Bông hoa nhỏ, bông hoa nhỏ,"},{"english":"Bloom and glow!","vietnamese":"Nở hoa thật xinh!"},{"english":"Green tree, pretty flower,","vietnamese":"Cây xanh, bông hoa đẹp,"},{"english":"Grow and grow every hour!","vietnamese":"Cùng lớn lên từng ngày!"},{"english":"Apple red, banana yellow,","vietnamese":"Táo màu đỏ, chuối màu vàng,"},{"english":"I love my garden, hello!","vietnamese":"Con yêu khu vườn của con!"}],"movements":["Ngồi thấp làm hạt giống.","Từ từ đứng lên và vươn cao.","Xòe hai bàn tay như hoa nở.","Đưa tay lên cao làm cây, chỉ vào táo và chuối."]}],
     goal: "Bé nhận biết một số loại cây, hoa, lá và quả quen thuộc.",
     words: [
       { english: "Tree", vietnamese: "Cây xanh", emoji: "🌳", pronunciation: "/triː/" },
@@ -261,7 +271,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "What color is the leaf? It is green.", vietnamese: "Chiếc lá màu gì? Lá có màu xanh." }
   },
   7: {
-    songs: [{"title":"The Wheels On The Bus","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=GzrjwOQpAl0","videoId":"GzrjwOQpAl0","language":"Tiếng Anh","note":"Bé hát và vận động theo bánh xe, cửa xe, cần gạt nước và còi xe buýt."}],
+    songs: [{"title":"Let's Go, Let's Go!","artist":"Team cô Thúy – Original song","language":"English","duration":"1–1.5 phút","note":"Bé gọi tên ô tô, xe buýt, xe đạp, tàu hỏa, thuyền và nhớ an toàn giao thông.","audioPath":"./assets/music/song-07-lets-go.mp3","lyrics":[{"english":"Here comes a car, beep, beep, beep!","vietnamese":"Ô tô đang đến, bim, bim, bim!"},{"english":"Here comes a bus, big and sweet!","vietnamese":"Xe buýt đang đến, thật to và đẹp!"},{"english":"Here comes a train, choo, choo, choo!","vietnamese":"Tàu hỏa đang đến, xình, xịch, xình!"},{"english":"Here comes a boat, sailing through!","vietnamese":"Thuyền đang đi, lướt trên dòng nước!"},{"english":"Let's go, let's go, on our way!","vietnamese":"Cùng đi nào, trên đường của chúng ta!"},{"english":"Stop and look before we play!","vietnamese":"Dừng lại và quan sát trước khi đi!"},{"english":"Red means stop, green means go,","vietnamese":"Đèn đỏ dừng lại, đèn xanh được đi,"},{"english":"Safety first, we all should know!","vietnamese":"An toàn là điều đầu tiên cần nhớ!"}],"movements":["Hai tay làm vô lăng ô tô.","Đưa hai tay ra trước mô phỏng xe buýt.","Hai tay chuyển động theo nhịp tàu hỏa.","Làm động tác chèo thuyền.","Giơ bàn tay ra hiệu dừng; nhắc bé qua đường cùng người lớn."]}],
     goal: "Bé nhận biết một số phương tiện giao thông quen thuộc và từ chỉ hành động đi lại.",
     words: [
       { english: "Car", vietnamese: "Ô tô", emoji: "🚗", pronunciation: "/kɑːr/" },
@@ -295,7 +305,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "What is this? It is a bus.", vietnamese: "Đây là gì? Đây là xe buýt." }
   },
   8: {
-    songs: [{"title":"Tết Tết Tết đến rồi – Ngày Tết Quê Em (Tet in My Homeland)","artist":"Tiny Wrist & BSK – Nhạc thiếu nhi song ngữ","url":"https://www.youtube.com/watch?v=1SYOP9IhC_I","videoId":"1SYOP9IhC_I","language":"Song ngữ Anh – Việt","note":"Bài hát Tết song ngữ, phù hợp tìm hiểu hoa Tết, gia đình và không khí ngày xuân."}],
+    songs: [{"title":"Happy Tet, Happy New Year!","artist":"Team cô Thúy – Original song","language":"English with Vietnamese cultural words","duration":"1–1.5 phút","note":"Bé làm quen hoa đào, hoa mai, bánh chưng, lì xì và lời chúc năm mới.","audioPath":"./assets/music/song-08-happy-tet.mp3","lyrics":[{"english":"Peach blossoms pink,","vietnamese":"Hoa đào màu hồng,"},{"english":"Apricot flowers yellow,","vietnamese":"Hoa mai màu vàng,"},{"english":"Banh chung on the table,","vietnamese":"Bánh chưng trên bàn,"},{"english":"Hello, hello!","vietnamese":"Xin chào, xin chào!"},{"english":"Happy Tet, happy New Year!","vietnamese":"Chúc mừng Tết, chúc mừng năm mới!"},{"english":"Smiles and laughter everywhere!","vietnamese":"Nụ cười và tiếng cười khắp nơi!"},{"english":"Lucky money, family near,","vietnamese":"Lì xì và gia đình sum vầy,"},{"english":"We love Tet, we love this year!","vietnamese":"Chúng mình yêu Tết, yêu năm mới này!"}],"movements":["Hai tay xòe làm hoa đào và hoa mai.","Hai tay tạo hình vuông bánh chưng.","Chắp tay chúc Tết.","Đưa hai tay nhận lì xì tượng trưng và ôm gia đình."]}],
     goal: "Bé nhận biết một số hình ảnh, đồ vật và hoạt động quen thuộc trong ngày Tết Việt Nam.",
     words: [
       { english: "Peach blossom", vietnamese: "Hoa đào", emoji: "🌸", pronunciation: "/piːtʃ ˈblɑː.səm/" },
@@ -329,7 +339,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "Happy New Year! This is a peach blossom.", vietnamese: "Chúc mừng năm mới! Đây là hoa đào." }
   },
   9: {
-    songs: [{"title":"How's The Weather?","artist":"Super Simple Songs","url":"https://www.youtube.com/watch?v=KBL5aXSJTlE","videoId":"KBL5aXSJTlE","language":"Tiếng Anh","note":"Bé luyện sunny, rainy, cloudy và câu hỏi How's the weather today?"}],
+    songs: [{"title":"How's the Weather?","artist":"Team cô Thúy – Original song","language":"English","duration":"1 phút","note":"Bé nhận biết sunny, rainy, windy, cloudy và rainbow.","audioPath":"./assets/music/song-09-hows-the-weather.mp3","lyrics":[{"english":"Sunny, sunny, shining bright!","vietnamese":"Trời nắng, trời nắng, sáng rực rỡ!"},{"english":"Rainy, rainy, drops of light!","vietnamese":"Trời mưa, trời mưa, giọt mưa rơi!"},{"english":"Windy, windy, blow, blow, blow!","vietnamese":"Gió thổi, gió thổi, vi vu!"},{"english":"Cloudy clouds are moving slow!","vietnamese":"Mây trôi, mây trôi thật chậm!"},{"english":"How's the weather today?","vietnamese":"Thời tiết hôm nay thế nào?"},{"english":"Look outside and come and play!","vietnamese":"Nhìn ra ngoài và cùng vui chơi!"},{"english":"Rainbow colors in the sky,","vietnamese":"Cầu vồng nhiều màu trên trời,"},{"english":"Red and yellow, shining high!","vietnamese":"Đỏ và vàng rực rỡ trên cao!"}],"movements":["Hai tay tạo hình mặt trời.","Ngón tay làm động tác mưa rơi.","Nghiêng người và đưa tay làm gió.","Hai tay tạo vòng cung cầu vồng."]}],
     goal: "Bé nhận biết một số hiện tượng thời tiết quen thuộc và nói câu ngắn về thời tiết.",
     words: [
       { english: "Sunny", vietnamese: "Có nắng", emoji: "☀️", pronunciation: "/ˈsʌn.i/" },
@@ -363,7 +373,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "How is the weather today? It is sunny.", vietnamese: "Hôm nay thời tiết thế nào? Trời có nắng." }
   },
   10: {
-    songs: [{"title":"Ai yêu Bác Hồ Chí Minh hơn thiếu niên nhi đồng","artist":"Phong Nhã – MV do Trịnh Minh Quân thực hiện","url":"https://www.youtube.com/watch?v=_B-GCQuH6O0","videoId":"_B-GCQuH6O0","language":"Tiếng Việt","note":"MV có sự tham gia của đông đảo thiếu nhi; giáo dục tình cảm kính yêu Bác Hồ."},{"title":"I Love Vietnam – bài hát thiếu nhi","artist":"Tìm video phù hợp trên YouTube","url":"https://www.youtube.com/results?search_query=I+Love+Vietnam+children+song+Vietnam","language":"Tiếng Anh / Tiếng Việt","note":"Liên kết tìm kiếm để giáo viên chọn video phù hợp về tình yêu quê hương, đất nước."}],
+    songs: [{"title":"I Love Vietnam","artist":"Team cô Thúy – Original song","language":"English","duration":"1–1.5 phút","note":"Bé làm quen Việt Nam, núi sông, lá cờ đỏ sao vàng và tình cảm kính yêu Bác Hồ.","audioPath":"./assets/music/song-10-i-love-vietnam.mp3","lyrics":[{"english":"Vietnam, Vietnam,","vietnamese":"Việt Nam, Việt Nam,"},{"english":"My lovely home!","vietnamese":"Quê hương thân yêu của con!"},{"english":"Green mountains, blue rivers,","vietnamese":"Núi xanh, sông biếc,"},{"english":"Wherever I roam.","vietnamese":"Dù đi đâu con vẫn nhớ."},{"english":"I love Vietnam,","vietnamese":"Con yêu Việt Nam,"},{"english":"My country so dear!","vietnamese":"Đất nước thân thương của con!"},{"english":"A red flag, a yellow star,","vietnamese":"Lá cờ đỏ, ngôi sao vàng,"},{"english":"Uncle Ho, we remember you,","vietnamese":"Chúng cháu luôn nhớ ơn Bác Hồ,"},{"english":"We love our country, yes, we do!","vietnamese":"Chúng cháu yêu đất nước Việt Nam!"}],"movements":["Đưa hai tay tạo hình trái tim.","Dang tay mô phỏng núi và dòng sông.","Chỉ lên lá cờ Việt Nam trong tranh.","Đặt tay lên ngực thể hiện tình yêu quê hương."]}],
     goal: "Bé làm quen với tên đất nước Việt Nam, lá cờ, quê hương và hình ảnh Bác Hồ qua nội dung phù hợp lứa tuổi.",
     words: [
       { english: "Vietnam", vietnamese: "Việt Nam", emoji: "🇻🇳", pronunciation: "/ˌvjetˈnɑːm/" },
@@ -397,7 +407,7 @@ export const topicContent: Record<number, TopicLearningContent> = {
     parentPrompt: { english: "What country is this? This is Vietnam.", vietnamese: "Đây là đất nước nào? Đây là Việt Nam." }
   },
   11: {
-    songs: [{"title":"The First Day Of School Song","artist":"Finny the Shark – Super Simple Songs","url":"https://www.youtube.com/watch?v=zC3SY9L9dus","videoId":"zC3SY9L9dus","language":"Tiếng Anh","note":"Bé làm quen trường học, cô giáo, học sinh, sách và đồ dùng học tập."}],
+    songs: [{"title":"Welcome to Primary School!","artist":"Team cô Thúy – Original song","language":"English","duration":"1–1.5 phút","note":"Bé làm quen trường tiểu học, lớp học, học sinh và đồ dùng học tập.","audioPath":"./assets/music/song-11-primary-school.mp3","lyrics":[{"english":"My pencil, my book,","vietnamese":"Bút chì của con, quyển sách của con,"},{"english":"My bag is ready!","vietnamese":"Chiếc cặp đã sẵn sàng!"},{"english":"My classroom is waiting,","vietnamese":"Lớp học đang chờ đón,"},{"english":"I'm happy and steady!","vietnamese":"Con vui vẻ và tự tin!"},{"english":"Primary school, here I come!","vietnamese":"Trường tiểu học ơi, con đến đây!"},{"english":"Learning and having fun!","vietnamese":"Cùng học tập và vui chơi!"},{"english":"Read and write, sing and play,","vietnamese":"Đọc và viết, hát và chơi,"},{"english":"I am ready for a brand-new day!","vietnamese":"Con sẵn sàng cho một ngày mới!"}],"movements":["Giả vờ đeo cặp.","Mở sách và cầm bút viết.","Bước chân tại chỗ như đến trường.","Giơ hai tay lên thể hiện tự tin."]}],
     goal: "Bé làm quen với một số hình ảnh, đồ dùng và hoạt động ở trường tiểu học để chuẩn bị tâm thế vào lớp Một.",
     words: [
       { english: "Primary school", vietnamese: "Trường tiểu học", emoji: "🏫", pronunciation: "/ˈpraɪ.mer.i skuːl/" },
