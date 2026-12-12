@@ -1,60 +1,51 @@
-# Làm quen tiếng Anh cùng cô và trò – Lớp 4 tuổi B2
+# LÀM QUEN TIẾNG ANH CÙNG CÔ VÀ TRÒ
+## Lớp 4 tuổi B2 – MN Nam Thanh Miện 1 – Team cô Thúy
 
-Ứng dụng web học tiếng Anh mầm non của MN Nam Thanh Miện 1 – Team cô Thúy.
+Ứng dụng web học tiếng Anh mầm non với giao diện Sky Blue.
 
-## Mục tiêu phiên bản đầu
+## Phiên bản hiện tại
 
-- Giao diện Sky Blue thân thiện với trẻ 4 tuổi.
-- 11 chủ đề học tập theo danh sách của lớp.
+- Trang chủ và 11 chủ đề theo đúng danh sách của lớp.
 - Khu vực Bé học, Phụ huynh và Quản trị nội dung mẫu.
-- Từ vựng mẫu cho chủ đề Trường mầm non.
-- Phát âm mẫu bằng chức năng đọc tiếng Anh có sẵn trên trình duyệt.
+- Từ vựng minh họa cho chủ đề Trường mầm non.
+- Phát âm tiếng Anh bằng Web Speech API của trình duyệt (tùy thiết bị và giọng đọc được cài đặt).
 - Trò chơi chọn đáp án tương tác.
-- Có thể thêm, sửa, xóa chủ đề trong bản xem trước trên cùng trình duyệt.
+- Quản lý chủ đề mẫu bằng localStorage trên trình duyệt hiện tại.
 
 ## Chạy thử trên máy tính
 
 Yêu cầu Node.js phiên bản LTS.
 
-1. Tải mã nguồn về máy hoặc mở bằng môi trường phát triển.
-2. Chạy npm install.
-3. Chạy npm run dev.
-4. Mở địa chỉ localhost được Vite hiển thị.
+1. Tải hoặc clone repository.
+2. Chạy `npm install`.
+3. Chạy `npm run dev`.
+4. Mở địa chỉ localhost do Vite hiển thị.
 
-## Build để triển khai
+## Xuất bản GitHub Pages
 
-- Chạy npm run build.
-- Thư mục kết quả là dist.
-- Có thể kết nối repository này với Cloudflare Pages.
-- Build command: npm run build
-- Build output directory: dist
+Repository được cấu hình để xuất bản tại:
 
-## Trạng thái và giới hạn hiện tại
+`https://cothuymnnamthanhmien1.github.io/kho-tieng-anh-co-Thuy/`
 
-Đây là phiên bản frontend khởi đầu. Nội dung chỉnh sửa hiện được lưu trong localStorage của trình duyệt đang sử dụng, chưa đồng bộ giữa các thiết bị.
+Workflow tự động nằm tại `.github/workflows/deploy.yml`.
 
-Chưa tích hợp đăng nhập, cơ sở dữ liệu dùng chung, lưu kết quả học tập trên máy chủ hoặc phân quyền thực tế. Không nhập thông tin cá nhân, hình ảnh, giọng nói hay dữ liệu nhạy cảm của trẻ vào phiên bản này.
+Trong GitHub, mở **Settings → Pages** và chọn **Build and deployment → Source: GitHub Actions**. Sau đó workflow sẽ build và deploy khi có commit trên nhánh `main`, hoặc có thể chạy thủ công từ tab **Actions**.
 
-Trước khi sử dụng chính thức, cần triển khai backend, xác thực người dùng, chính sách phân quyền dữ liệu, sao lưu và rà soát yêu cầu bảo vệ dữ liệu trẻ em.
+Build command: `npm install && npm run build`  
+Output directory: `dist`
+
+## Giới hạn quan trọng của phiên bản đầu
+
+Đây mới là frontend thử nghiệm. Quản trị chủ đề lưu trong localStorage của trình duyệt đang dùng; thay đổi không đồng bộ giữa các thiết bị.
+
+Chưa có tài khoản giáo viên/phụ huynh, cơ sở dữ liệu dùng chung, lưu kết quả trên máy chủ, xác thực quyền truy cập hoặc quản trị nội dung bảo mật. Không nhập dữ liệu nhận dạng, hình ảnh, giọng nói, sức khỏe hay thông tin riêng tư của trẻ vào phiên bản này.
+
+Trước khi sử dụng chính thức trong trường, cần triển khai backend và xác thực, phân quyền theo lớp/phụ huynh, bảo vệ dữ liệu trẻ, sao lưu và rà soát các yêu cầu pháp lý có liên quan.
 
 ## Công nghệ
 
-- React
-- TypeScript
+- React + TypeScript
 - Vite
 - Lucide React
-- Web Speech API (tùy khả năng hỗ trợ của trình duyệt)
-
-## Chủ đề
-
-1. Trường mầm non
-2. Bản thân bé
-3. Gia đình bé
-4. Nghề nghiệp
-5. Động vật
-6. Thực vật
-7. Giao thông
-8. Tết
-9. Hiện tượng tự nhiên
-10. Quê hương, đất nước, Bác Hồ
-11. Trường tiểu học
+- Web Speech API
+- GitHub Actions + GitHub Pages
