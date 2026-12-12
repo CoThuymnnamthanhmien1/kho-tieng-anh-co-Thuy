@@ -1,9 +1,11 @@
-const CACHE_NAME = "english-team-co-thuy-v2";
+const CACHE_NAME = "english-team-co-thuy-v3";
 const APP_BASE = self.registration.scope;
 const APP_SHELL = [
   APP_BASE,
   new URL("manifest.webmanifest", APP_BASE).toString(),
-  new URL("icon.svg", APP_BASE).toString()
+  new URL("icon.svg", APP_BASE).toString(),
+  new URL("assets/illustrations.svg", APP_BASE).toString(),
+  new URL("assets/audio/manifest.json", APP_BASE).toString()
 ];
 
 self.addEventListener("install", (event) => {
