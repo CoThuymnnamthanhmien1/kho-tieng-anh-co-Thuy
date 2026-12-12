@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-team-co-thuy-v3";
+const CACHE_NAME = "english-team-co-thuy-v4";
 const APP_BASE = self.registration.scope;
 const APP_SHELL = [
   APP_BASE,
@@ -29,6 +29,8 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
+  // Let the browser request audio byte ranges directly from GitHub Pages.
+  if (request.headers.has("range")) return;
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
