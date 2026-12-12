@@ -28,6 +28,19 @@ jobs:
           sudo apt-get install -y espeak-ng lame
       - name: Generate 88 pronunciation MP3 files
         run: python3 scripts/generate_audio.py
+      - name: Import 55 vocabulary illustrations when ZIP is uploaded
+        run: |
+          if [ -f assets-upload/Team_Co_Thuy_55_Tranh_3D.zip ]; then
+            unzip -o assets-upload/Team_Co_Thuy_55_Tranh_3D.zip -d .
+            count=$(find public/assets/vocabulary -type f -name '*.webp' | wc -l)
+            if [ "$count" -ne 55 ]; then
+              echo "Expected 55 vocabulary images, found $count"
+              exit 1
+            fi
+            echo "Imported $count vocabulary illustrations."
+          else
+            echo "Illustration ZIP not uploaded yet; the app will show emoji fallbacks."
+          fi
       - name: Install dependencies
         run: npm install
       - name: Build application
