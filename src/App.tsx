@@ -31,15 +31,16 @@ function loadTopics(): Topic[] {
 }
 
 function speakEnglish(text: string): void {
-  if (!("speechSynthesis" in window)) {
+  const speech = window.speechSynthesis;
+  if (typeof speech === "undefined") {
     window.alert("Trình duyệt này chưa hỗ trợ đọc tiếng Anh. Bố mẹ có thể đọc mẫu cho bé nghe nhé!");
     return;
   }
-  window.speechSynthesis.cancel();
+  speech.cancel();
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = "en-US";
   utterance.rate = 0.82;
-  window.speechSynthesis.speak(utterance);
+  speech.speak(utterance);
 }
 
 export default function App() {
