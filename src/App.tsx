@@ -109,7 +109,7 @@ function SongCard({ song }: { song: SongResource }) {
 
       {audioAvailable ? (
         <div className="local-song-player">
-          <div><strong>🎵 Bản nhạc của lớp mình</strong><small>Phát trực tiếp trong ứng dụng – không cần YouTube</small></div>
+          <div><strong>🎵 Bản nhạc của lớp mình</strong><small>Giọng nữ tổng hợp kiểu hát theo nhịp · nhạc nền tự phối · phát trực tiếp trong ứng dụng</small></div>
           <audio controls preload="none" src={song.audioPath}>
             Trình duyệt chưa hỗ trợ phát âm thanh.
           </audio>
@@ -118,8 +118,8 @@ function SongCard({ song }: { song: SongResource }) {
         <div className="song-production-status">
           <Headphones size={20}/>
           <div>
-            <strong>Bản nhạc có giọng hát đang được sản xuất</strong>
-            <p>Hiện lời bài hát đã có trong ứng dụng. Sau khi có file MP3 hoàn chỉnh, trình phát nhạc trực tiếp sẽ tự xuất hiện tại đây.</p>
+            <strong>11 file MP3 đã tạo xong, đang chờ đưa lên website</strong>
+            <p>Cô tải gói ZIP bài hát lên thư mục assets-upload trên GitHub. Hệ thống sẽ tự nhập 11 bài, kiểm tra tên file và xuất bản trình phát nhạc trực tiếp.</p>
           </div>
           <span className="song-status-pill">Chờ MP3</span>
         </div>
