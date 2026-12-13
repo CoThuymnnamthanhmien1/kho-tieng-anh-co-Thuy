@@ -700,3 +700,34 @@ h2 { color: #087db8; font-size: 28px; margin: 7px 0 4px; font-weight: 900; }
 .song-video-player > div small {
   line-height: 1.5;
 }
+
+
+/* YouTube song videos embedded inside the lesson player */
+.youtube-song-embed {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #e8f6ff;
+  border: 1px solid #cbeafa;
+}
+.youtube-song-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.youtube-fallback-link,
+.song-production-status a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  color: #087bb9;
+  font-weight: 600;
+  text-decoration: none;
+}
+.youtube-fallback-link:hover,
+.song-production-status a:hover {
+  text-decoration: underline;
+}
