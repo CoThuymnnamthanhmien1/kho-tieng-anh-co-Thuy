@@ -135,6 +135,7 @@ function SongCard({ song }: { song: SongResource }) {
           <div>
             <strong>▶ Video bài hát tham khảo</strong>
             <small>{song.youtubeTitle} · {song.youtubeChannel}</small>
+            {song.youtubeNote && <small>{song.youtubeNote}</small>}
           </div>
           <div className="youtube-song-embed">
             <iframe
@@ -150,15 +151,33 @@ function SongCard({ song }: { song: SongResource }) {
             Nếu video không phát, mở trên YouTube <ExternalLink size={14}/>
           </a>
         </div>
+      ) : song.sunoEmbedUrl ? (
+        <div className="local-song-player suno-song-player">
+          <div>
+            <strong>🎵 Bài hát do Team cô Thúy tạo</strong>
+            <small>Trình phát Suno nhúng trực tiếp · không cần tải MP3 hoặc công khai trên hồ sơ.</small>
+          </div>
+          <div className="suno-song-embed">
+            <iframe
+              src={song.sunoEmbedUrl}
+              title={song.title}
+              loading="lazy"
+              allow="autoplay; encrypted-media"
+            />
+          </div>
+          <a className="youtube-fallback-link" href={song.sunoUrl} target="_blank" rel="noreferrer">
+            Nếu trình phát không mở, nghe trên Suno <ExternalLink size={14}/>
+          </a>
+        </div>
       ) : song.sunoUrl ? (
         <div className="song-production-status">
           <Headphones size={20}/>
           <div>
             <strong>Bài hát gốc của Team cô Thúy đã được tạo</strong>
-            <p>Bản này đang để riêng tư trên Suno nên phụ huynh chưa thể nghe trực tiếp trên website. Cần tải MP3 lên website hoặc cô cho phép công khai bài trên Suno.</p>
-            <a href={song.sunoUrl} target="_blank" rel="noreferrer">Cô nghe bản nhạc trong tài khoản Suno <ExternalLink size={13}/></a>
+            <p>Trình phát đang được cập nhật. Cô có thể mở bản nhạc trong tài khoản Suno.</p>
+            <a href={song.sunoUrl} target="_blank" rel="noreferrer">Mở bài hát trên Suno <ExternalLink size={13}/></a>
           </div>
-          <span className="song-status-pill">Đang chờ MP3</span>
+          <span className="song-status-pill">Đang cập nhật</span>
         </div>
       ) : (
         <div className="song-production-status">
