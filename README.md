@@ -52,7 +52,7 @@ For teacher-managed shared uploads and replacements, connect a protected backend
 
 The song section now distinguishes original Team cô Thúy tracks from curated YouTube learning videos. Six topics without a finished original MP3 use an embedded YouTube player from the source channel: plants, transport, Vietnamese Tet, weather, Vietnam culture, and primary-school readiness. The app uses YouTube's privacy-enhanced embed domain and provides a direct YouTube fallback link. These are third-party videos; the app does not download or rehost them.
 
-Five original Team cô Thúy songs have been generated in Suno. They are currently private in the Suno workspace; public parents cannot play them until the owner either supplies MP3 files for website hosting or explicitly publishes the songs on Suno. The app shows this status instead of pretending that private Suno pages are public.
+Five original Team cô Thúy songs have been generated in Suno. The app uses Suno's hosted player embed from each song's direct link, with a fallback link to the song page. This avoids spending download credits and does not publish the songs to the public Suno profile. Because the player is hosted by Suno, its availability depends on Suno's embed and sharing behaviour; test on mobile and desktop, and retain the fallback link.
 
 The older synthetic MP3 pack and automatic video-render step are not used as the live song soundtrack because the teacher requested a better musical version. They remain archived as production material only. Do not deploy those older synthetic songs as the current music.
 
