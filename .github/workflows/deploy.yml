@@ -28,23 +28,6 @@ jobs:
           sudo apt-get install -y espeak-ng lame
       - name: Generate 88 pronunciation MP3 files
         run: python3 scripts/generate_audio.py
-      - name: Import original song MP3s when ZIP is uploaded
-        run: |
-          if [ -f assets-upload/Team_Co_Thuy_11_Bai_Hat_MP3.zip ]; then
-            mkdir -p public/assets/music
-            unzip -o assets-upload/Team_Co_Thuy_11_Bai_Hat_MP3.zip -d public/assets/music
-            for i in $(seq -w 1 11); do
-              file="public/assets/music/song-$i-"
-              found=$(find public/assets/music -maxdepth 1 -type f -name "song-$i-*.mp3" | wc -l)
-              if [ "$found" -ne 1 ]; then
-                echo "Expected exactly one MP3 for song $i, found $found"
-                exit 1
-              fi
-            done
-            echo "Imported all 11 original song MP3 files."
-          else
-            echo "Original song MP3 ZIP not uploaded yet; app will show lyrics and movement guide."
-          fi
       - name: Import 55 vocabulary illustrations when ZIP is uploaded
         run: |
           if [ -f assets-upload/Team_Co_Thuy_55_Tranh_3D.zip ]; then
@@ -58,11 +41,6 @@ jobs:
           else
             echo "Illustration ZIP not uploaded yet; the app will show emoji fallbacks."
           fi
-      - name: Generate 11 illustrated song videos
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core python3-pil
-          python3 scripts/generate_song_videos.py
       - name: Install dependencies
         run: npm install
       - name: Build application
