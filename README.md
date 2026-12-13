@@ -48,11 +48,13 @@ The 55 vocabulary illustrations are delivered as individual WebP files in 11 top
 
 For teacher-managed shared uploads and replacements, connect a protected backend/storage service with teacher-only write access. Do not store children's personal information or recordings in the public asset folder.
 
-## 11 video bài hát minh họa
+## Song library and external video references
 
-The deployment workflow generates one MP4 for each original song using the existing song MP3 and the five matching WebP vocabulary illustrations for that topic. Each video uses gentle zoom motion, an opening title card, one bilingual lyric card per sung line, and a closing encouragement card. The MP4 soundtrack is the existing local MP3; the app plays the video directly in its song section. No YouTube embed or external video service is required.
+The song section now distinguishes original Team cô Thúy tracks from curated YouTube learning videos. Six topics without a finished original MP3 use an embedded YouTube player from the source channel: plants, transport, Vietnamese Tet, weather, Vietnam culture, and primary-school readiness. The app uses YouTube's privacy-enhanced embed domain and provides a direct YouTube fallback link. These are third-party videos; the app does not download or rehost them.
 
-Videos are generated at 1280×720, 24 fps, with Vietnamese captions. The output files are placed under `public/assets/music/videos/` and cover images under `public/assets/music/covers/`.
+Five original Team cô Thúy songs have been generated in Suno. They are currently private in the Suno workspace; public parents cannot play them until the owner either supplies MP3 files for website hosting or explicitly publishes the songs on Suno. The app shows this status instead of pretending that private Suno pages are public.
+
+The older synthetic MP3 pack and automatic video-render step are not used as the live song soundtrack because the teacher requested a better musical version. They remain archived as production material only. Do not deploy those older synthetic songs as the current music.
 
 ## Bản làm lại bài mẫu 01 – Hello, My School!
 
