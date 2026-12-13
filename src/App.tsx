@@ -105,9 +105,9 @@ function SongCard({ song }: { song: SongResource }) {
   return (
     <article className="original-song-card">
       <div className="original-song-heading">
-        <span className="song-cover-art">🎬</span>
+        <span className="song-cover-art">🎵</span>
         <div className="original-song-title">
-          <span className="eyebrow blue">BÀI HÁT + VIDEO MINH HỌA · TEAM CÔ THÚY</span>
+          <span className="eyebrow blue">KHO BÀI HÁT · TEAM CÔ THÚY</span>
           <h3>{song.title}</h3>
           <p>{song.note}</p>
           <small>{song.duration} · {song.language}</small>
@@ -116,7 +116,7 @@ function SongCard({ song }: { song: SongResource }) {
 
       {videoAvailable ? (
         <div className="local-song-player song-video-player">
-          <div><strong>🎵 Xem và nghe bài hát</strong><small>Hình minh họa chuyển động, lời tiếng Anh và nghĩa tiếng Việt xuất hiện theo từng đoạn nhạc.</small></div>
+          <div><strong>🎵 Xem và nghe bài hát của lớp</strong><small>Video minh họa và âm thanh được phát trực tiếp trong ứng dụng.</small></div>
           <video controls playsInline preload="metadata" poster={song.posterPath}>
             <source src={song.videoPath} type="video/mp4"/>
             Trình duyệt chưa hỗ trợ phát video.
@@ -124,18 +124,48 @@ function SongCard({ song }: { song: SongResource }) {
         </div>
       ) : audioAvailable ? (
         <div className="local-song-player">
-          <div><strong>🎵 Nghe bài hát</strong><small>Trong khi video minh họa được tạo, bé có thể nghe bản nhạc và xem lời song ngữ bên dưới.</small></div>
+          <div><strong>🎵 Nghe bài hát của lớp</strong><small>Phát trực tiếp file MP3 đã được đưa lên website.</small></div>
           <audio controls preload="none" src={song.audioPath}>
             Trình duyệt chưa hỗ trợ phát âm thanh.
           </audio>
-          <span className="song-status-pill">Video đang cập nhật</span>
+          <span className="song-status-pill">Video minh họa đang cập nhật</span>
+        </div>
+      ) : song.youtubeVideoId ? (
+        <div className="local-song-player youtube-song-player">
+          <div>
+            <strong>▶ Video bài hát tham khảo</strong>
+            <small>{song.youtubeTitle} · {song.youtubeChannel}</small>
+          </div>
+          <div className="youtube-song-embed">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${song.youtubeVideoId}`}
+              title={song.youtubeTitle || song.title}
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+            />
+          </div>
+          <a className="youtube-fallback-link" href={song.youtubeUrl} target="_blank" rel="noreferrer">
+            Nếu video không phát, mở trên YouTube <ExternalLink size={14}/>
+          </a>
+        </div>
+      ) : song.sunoUrl ? (
+        <div className="song-production-status">
+          <Headphones size={20}/>
+          <div>
+            <strong>Bài hát gốc của Team cô Thúy đã được tạo</strong>
+            <p>Bản này đang để riêng tư trên Suno nên phụ huynh chưa thể nghe trực tiếp trên website. Cần tải MP3 lên website hoặc cô cho phép công khai bài trên Suno.</p>
+            <a href={song.sunoUrl} target="_blank" rel="noreferrer">Cô nghe bản nhạc trong tài khoản Suno <ExternalLink size={13}/></a>
+          </div>
+          <span className="song-status-pill">Đang chờ MP3</span>
         </div>
       ) : (
         <div className="song-production-status">
           <Headphones size={20}/>
           <div>
-            <strong>Học liệu âm thanh và video đang được cập nhật</strong>
-            <p>Hệ thống sẽ tự đưa bản nhạc và video minh họa vào đây sau khi hoàn tất xuất bản.</p>
+            <strong>Học liệu âm thanh đang được cập nhật</strong>
+            <p>Bài hát sẽ xuất hiện tại đây sau khi có file MP3.</p>
           </div>
           <span className="song-status-pill">Đang cập nhật</span>
         </div>
